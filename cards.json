@@ -1,0 +1,2062 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "wildberger",
+    "repo_name": "wildberger",
+    "title": "Norman J. Wildberger",
+    "base_url": "https://geometor.github.io/wildberger",
+    "github_url": "https://github.com/geometor/wildberger",
+    "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/wildberger/about/",
+      "description": "The GEOMETOR edition of Norman J. Wildberger establishes a comprehensive digital critical codex synthesizing the revolutionary algebraic framework of Divine Proportions: Rational Trigonometry to Universal Geometry (Wildberger2005) and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index",
+        "about-wildberger"
+      ]
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/wildberger/bibliography.html",
+      "description": "Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-wildberger2005",
+        "wildberger2005",
+        "cite-wildberger2007",
+        "wildberger2007",
+        "cite-wildberger2008",
+        "wildberger2008",
+        "cite-wildberger2009",
+        "wildberger2009",
+        "cite-artin1957",
+        "artin1957",
+        "cite-coxetergreitzer1967",
+        "coxetergreitzer1967",
+        "cite-euclidelements",
+        "euclidelements",
+        "cite-kimberling1998",
+        "kimberling1998",
+        "cite-pacioli1509",
+        "pacioli1509",
+        "cite-seelignotebooks",
+        "seelignotebooks",
+        "cite-snappertroyer1971",
+        "snappertroyer1971"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/wildberger/changelog.html",
+      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/wildberger/glossary.html",
+      "description": "Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Glossary",
+      "labels": [
+        "glossary"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Norman J. Wildberger",
+      "url": "https://geometor.github.io/wildberger/",
+      "description": "Norman J. Wildberger (b. 1955) reformulated classical geometry and trigonometry without transcendental circular functions or irrational distances—replacing length and angle with quadrance and spread. geometor.wildberger translates his…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger Medallion"
+    },
+    "log/26.315-initial-codex": {
+      "id": "log/26.315-initial-codex",
+      "docname": "log/26.315-initial-codex",
+      "type": "log",
+      "title": "Initial 28-Principle Rational Trigonometry & Universal Codex",
+      "url": "https://geometor.github.io/wildberger/log/26.315-initial-codex.html",
+      "description": "Launched geometor.wildberger v0.1.0, synthesizing the foundational and advanced principles of Norman J. Wildberger’s Divine Proportions: Rational Trigonometry to Universal Geometry (Wildberger2005) and Chromogeometry (Wildberger2008) into…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Initial 28-Principle Rational Trigonometry & Universal Codex",
+      "facets": {
+        "date": "2026-11-11",
+        "tags": [
+          "rational-trigonometry",
+          "universal-geometry",
+          "chromogeometry",
+          "sympy"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/wildberger/log/",
+      "description": "Chronological research and engineering log for geometor.wildberger.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/wildberger/__main__/index": {
+      "id": "modules/api/geometor/wildberger/__main__/index",
+      "docname": "modules/api/geometor/wildberger/__main__/index",
+      "type": "article",
+      "title": "geometor.wildberger.__main__",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/__main__/",
+      "description": "Command-line interface for geometor.wildberger.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.__main__"
+    },
+    "modules/api/geometor/wildberger/apparatus/index": {
+      "id": "modules/api/geometor/wildberger/apparatus/index",
+      "docname": "modules/api/geometor/wildberger/apparatus/index",
+      "type": "article",
+      "title": "geometor.wildberger.apparatus",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/apparatus/",
+      "description": "Scholarly apparatus generator (glossary.rst, persons.rst, bibliography.rst).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.apparatus"
+    },
+    "modules/api/geometor/wildberger/catalog/index": {
+      "id": "modules/api/geometor/wildberger/catalog/index",
+      "docname": "modules/api/geometor/wildberger/catalog/index",
+      "type": "article",
+      "title": "geometor.wildberger.catalog",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/catalog/",
+      "description": "Master catalog of the 28 Rational Trigonometry & Universal Geometry Principles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.catalog"
+    },
+    "modules/api/geometor/wildberger/catalog_a/index": {
+      "id": "modules/api/geometor/wildberger/catalog_a/index",
+      "docname": "modules/api/geometor/wildberger/catalog_a/index",
+      "type": "article",
+      "title": "geometor.wildberger.catalog_a",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/catalog_a/",
+      "description": "Catalog definitions for Principles W.01 through W.14 (Parts I, II & early III).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.catalog_a"
+    },
+    "modules/api/geometor/wildberger/catalog_b/index": {
+      "id": "modules/api/geometor/wildberger/catalog_b/index",
+      "docname": "modules/api/geometor/wildberger/catalog_b/index",
+      "type": "article",
+      "title": "geometor.wildberger.catalog_b",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/catalog_b/",
+      "description": "Catalog definitions for Principles W.15 through W.28 (Parts III & IV).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.catalog_b"
+    },
+    "modules/api/geometor/wildberger/invariants/index": {
+      "id": "modules/api/geometor/wildberger/invariants/index",
+      "docname": "modules/api/geometor/wildberger/invariants/index",
+      "type": "article",
+      "title": "geometor.wildberger.invariants",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/invariants/",
+      "description": "Exact algebraic invariants for Rational Trigonometry and Universal Geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.invariants"
+    },
+    "modules/api/geometor/wildberger/models/index": {
+      "id": "modules/api/geometor/wildberger/models/index",
+      "docname": "modules/api/geometor/wildberger/models/index",
+      "type": "article",
+      "title": "geometor.wildberger.models",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/models/",
+      "description": "Exact geometor.model.Model builders and SymPy verifiers for W.01..`W.28`.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.models"
+    },
+    "modules/api/geometor/wildberger/models_a/index": {
+      "id": "modules/api/geometor/wildberger/models_a/index",
+      "docname": "modules/api/geometor/wildberger/models_a/index",
+      "type": "article",
+      "title": "geometor.wildberger.models_a",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/models_a/",
+      "description": "Exact geometor.model.Model builders and SymPy verifiers for W.01..`W.14`.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.models_a"
+    },
+    "modules/api/geometor/wildberger/models_b/index": {
+      "id": "modules/api/geometor/wildberger/models_b/index",
+      "docname": "modules/api/geometor/wildberger/models_b/index",
+      "type": "article",
+      "title": "geometor.wildberger.models_b",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/models_b/",
+      "description": "Exact geometor.model.Model builders and SymPy verifiers for W.15..`W.28`.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.models_b"
+    },
+    "modules/api/geometor/wildberger/proofs/index": {
+      "id": "modules/api/geometor/wildberger/proofs/index",
+      "docname": "modules/api/geometor/wildberger/proofs/index",
+      "type": "article",
+      "title": "geometor.wildberger.proofs",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/proofs/",
+      "description": "Symbolic SymPy theorem provers for Rational Trigonometry and Universal Geometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.proofs"
+    },
+    "modules/api/geometor/wildberger/render/index": {
+      "id": "modules/api/geometor/wildberger/render/index",
+      "docname": "modules/api/geometor/wildberger/render/index",
+      "type": "article",
+      "title": "geometor.wildberger.render",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/render/",
+      "description": "Explorer-styled interactive SVG renderer for GEOMETOR Wildberger.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.render"
+    },
+    "modules/api/geometor/wildberger/solvers/index": {
+      "id": "modules/api/geometor/wildberger/solvers/index",
+      "docname": "modules/api/geometor/wildberger/solvers/index",
+      "type": "article",
+      "title": "geometor.wildberger.solvers",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/solvers/",
+      "description": "Exact polynomial triangle and surveying solvers for Rational Trigonometry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.solvers"
+    },
+    "modules/api/geometor/wildberger/topics/index": {
+      "id": "modules/api/geometor/wildberger/topics/index",
+      "docname": "modules/api/geometor/wildberger/topics/index",
+      "type": "article",
+      "title": "geometor.wildberger.topics",
+      "url": "https://geometor.github.io/wildberger/modules/api/geometor/wildberger/topics/",
+      "description": "Codex generator for the 28 Rational Trigonometry Principle Dossiers (w-01..`w-28`).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "geometor.wildberger.topics"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/wildberger/modules/",
+      "description": "geometor.wildberger is organized into focused symbolic, geometric, and publishing modules:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/apollonius": {
+      "id": "people/apollonius",
+      "docname": "people/apollonius",
+      "type": "person",
+      "title": "Apollonius",
+      "url": "https://geometor.github.io/wildberger/people/apollonius.html",
+      "description": "Author of Conics, whose median theorem and focal conic reflections become derivative-free polynomial laws in W.13, W.20, and W.21.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Apollonius",
+      "facets": {
+        "site_url": "https://geometor.github.io/apollonius/",
+        "github_url": "https://github.com/geometor/apollonius"
+      },
+      "labels": [
+        "person-apollonius",
+        "apollonius"
+      ]
+    },
+    "people/archimedes": {
+      "id": "people/archimedes",
+      "docname": "people/archimedes",
+      "type": "person",
+      "title": "Archimedes",
+      "url": "https://geometor.github.io/wildberger/people/archimedes.html",
+      "description": "Hellenistic mathematician after whom Wildberger named Archimedes’ function mathcal{A}(Q_1, Q_2, Q_3) for collinearity and triangle quadrea.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Archimedes",
+      "facets": {
+        "site_url": "https://geometor.github.io/archimedes/",
+        "github_url": "https://github.com/geometor/archimedes"
+      },
+      "labels": [
+        "person-archimedes",
+        "archimedes"
+      ]
+    },
+    "people/bernoulli": {
+      "id": "people/bernoulli",
+      "docname": "people/bernoulli",
+      "type": "person",
+      "title": "Bernoulli",
+      "url": "https://geometor.github.io/wildberger/people/bernoulli.html",
+      "description": "Swiss mathematician who introduced the lemniscate (Q = a(1 - 2s) in rational polar coordinates, W.28).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Bernoulli",
+      "labels": [
+        "person-bernoulli",
+        "bernoulli"
+      ]
+    },
+    "people/brahmagupta": {
+      "id": "people/brahmagupta",
+      "docname": "people/brahmagupta",
+      "type": "person",
+      "title": "Brahmagupta",
+      "url": "https://geometor.github.io/wildberger/people/brahmagupta.html",
+      "description": "Indian mathematician whose cyclic quadrilateral area formula (Brahmasphutasiddhanta, 628 CE) underpins cyclic quadrea.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Brahmagupta",
+      "labels": [
+        "person-brahmagupta",
+        "brahmagupta"
+      ]
+    },
+    "people/ceva": {
+      "id": "people/ceva",
+      "docname": "people/ceva",
+      "type": "person",
+      "title": "Ceva",
+      "url": "https://geometor.github.io/wildberger/people/ceva.html",
+      "description": "Italian geometer who proved Ceva’s concurrency theorem (De lineis rectis, 1678, W.14).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Ceva",
+      "facets": {
+        "site_url": "https://geometor.github.io/ceva/",
+        "github_url": "https://github.com/geometor/ceva"
+      },
+      "labels": [
+        "person-ceva",
+        "ceva"
+      ]
+    },
+    "people/chebyshev": {
+      "id": "people/chebyshev",
+      "docname": "people/chebyshev",
+      "type": "person",
+      "title": "Chebyshev",
+      "url": "https://geometor.github.io/wildberger/people/chebyshev.html",
+      "description": "Russian mathematician whose orthogonal polynomials T_n rescale onto Wildberger’s spread polynomials S_n(s) (W.05).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Chebyshev",
+      "labels": [
+        "person-chebyshev",
+        "chebyshev"
+      ]
+    },
+    "people/conway": {
+      "id": "people/conway",
+      "docname": "people/conway",
+      "type": "person",
+      "title": "Conway",
+      "url": "https://geometor.github.io/wildberger/people/conway.html",
+      "description": "Introduced Conway triangle notation (S_A, S_B, S_C), matching the quadratic Cross Law numerators (Q_j + Q_k - Q_i)/2.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Conway",
+      "labels": [
+        "person-conway",
+        "conway"
+      ]
+    },
+    "people/desargues": {
+      "id": "people/desargues",
+      "docname": "people/desargues",
+      "type": "person",
+      "title": "Desargues",
+      "url": "https://geometor.github.io/wildberger/people/desargues.html",
+      "description": "Founder of synthetic projective geometry and harmonic involution theory.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Desargues",
+      "labels": [
+        "person-desargues",
+        "desargues"
+      ]
+    },
+    "people/descartes": {
+      "id": "people/descartes",
+      "docname": "people/descartes",
+      "type": "person",
+      "title": "Descartes",
+      "url": "https://geometor.github.io/wildberger/people/descartes.html",
+      "description": "Founder of analytic coordinate geometry (La Géométrie, 1637) and discoverer of the folium of Descartes (W.28).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Descartes",
+      "labels": [
+        "person-descartes",
+        "descartes"
+      ]
+    },
+    "people/diocles": {
+      "id": "people/diocles",
+      "docname": "people/diocles",
+      "type": "person",
+      "title": "Diocles",
+      "url": "https://geometor.github.io/wildberger/people/diocles.html",
+      "description": "Greek geometer whose On Burning Mirrors established the focal reflection property of the parabola.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Diocles",
+      "labels": [
+        "person-diocles",
+        "diocles"
+      ]
+    },
+    "people/euclid": {
+      "id": "people/euclid",
+      "docname": "people/euclid",
+      "type": "person",
+      "title": "Euclid",
+      "url": "https://geometor.github.io/wildberger/people/euclid.html",
+      "description": "Author of the thirteen books of the Elements, whose synthetic propositions from Books I–IV, VI, and XIII gain field-independent algebraic proofs in Universal Geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Euclid",
+      "facets": {
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid",
+        "euclid"
+      ]
+    },
+    "people/euler": {
+      "id": "people/euler",
+      "docname": "people/euler",
+      "type": "person",
+      "title": "Euler",
+      "url": "https://geometor.github.io/wildberger/people/euler.html",
+      "description": "Proved the collinearity of triangle centers along the Euler line (W.16) and the four-point planar distance relation (W.18).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Euler",
+      "facets": {
+        "site_url": "https://geometor.github.io/euler/",
+        "github_url": "https://github.com/geometor/euler"
+      },
+      "labels": [
+        "person-euler",
+        "euler"
+      ]
+    },
+    "people/galileo": {
+      "id": "people/galileo",
+      "docname": "people/galileo",
+      "type": "person",
+      "title": "Galileo",
+      "url": "https://geometor.github.io/wildberger/people/galileo.html",
+      "description": "Establisher of parabolic projectile kinematics (Two New Sciences, 1638), reformulated via S_2(s) in W.26.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Galileo",
+      "labels": [
+        "person-galileo",
+        "galileo"
+      ]
+    },
+    "people/hansen": {
+      "id": "people/hansen",
+      "docname": "people/hansen",
+      "type": "person",
+      "title": "Hansen",
+      "url": "https://geometor.github.io/wildberger/people/hansen.html",
+      "description": "Danish-German astronomer and geodesist who formulated Hansen’s two-station surveying problem (1841, W.25).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Hansen",
+      "labels": [
+        "person-hansen",
+        "hansen"
+      ]
+    },
+    "people/heron": {
+      "id": "people/heron",
+      "docname": "people/heron",
+      "type": "person",
+      "title": "Heron",
+      "url": "https://geometor.github.io/wildberger/people/heron.html",
+      "description": "Geometer and engineer whose radical area formula squares cleanly into mathcal{A} = 16 Delta^2.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Heron",
+      "facets": {
+        "site_url": "https://geometor.github.io/heron/",
+        "github_url": "https://github.com/geometor/heron"
+      },
+      "labels": [
+        "person-heron",
+        "heron"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/wildberger/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kepler": {
+      "id": "people/kepler",
+      "docname": "people/kepler",
+      "type": "person",
+      "title": "Kepler",
+      "url": "https://geometor.github.io/wildberger/people/kepler.html",
+      "description": "Astronomer and geometer whose Golden Right Triangle has pure golden-power quadrances (1, phi, phi^2) and spreads (1/phi^2, 1/phi, 1) (W.11).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Kepler",
+      "facets": {
+        "site_url": "https://geometor.github.io/kepler/",
+        "github_url": "https://github.com/geometor/kepler"
+      },
+      "labels": [
+        "person-kepler",
+        "kepler"
+      ]
+    },
+    "people/menelaus": {
+      "id": "people/menelaus",
+      "docname": "people/menelaus",
+      "type": "person",
+      "title": "Menelaus",
+      "url": "https://geometor.github.io/wildberger/people/menelaus.html",
+      "description": "Astronomer and geometer whose transversal theorem shares the exact multiplicative quadrance balance of Ceva’s theorem (W.14).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Menelaus",
+      "facets": {
+        "site_url": "https://geometor.github.io/menelaus/",
+        "github_url": "https://github.com/geometor/menelaus"
+      },
+      "labels": [
+        "person-menelaus",
+        "menelaus"
+      ]
+    },
+    "people/minkowski": {
+      "id": "people/minkowski",
+      "docname": "people/minkowski",
+      "type": "person",
+      "title": "Minkowski",
+      "url": "https://geometor.github.io/wildberger/people/minkowski.html",
+      "description": "Formulated relativistic spacetime geometry (1908), corresponding to the Red metric Q_R = Delta x^2 - Delta y^2 of Chromogeometry (W.23).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Minkowski",
+      "labels": [
+        "person-minkowski",
+        "minkowski"
+      ]
+    },
+    "people/pacioli": {
+      "id": "people/pacioli",
+      "docname": "people/pacioli",
+      "type": "person",
+      "title": "Pacioli",
+      "url": "https://geometor.github.io/wildberger/people/pacioli.html",
+      "description": "Franciscan mathematician and author of De Divina Proportione (1509, illustrated by Leonardo da Vinci), celebrating phi and the five Platonic solids.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Pacioli",
+      "facets": {
+        "site_url": "https://geometor.github.io/pacioli/",
+        "github_url": "https://github.com/geometor/pacioli"
+      },
+      "labels": [
+        "person-pacioli",
+        "pacioli"
+      ]
+    },
+    "people/pappus": {
+      "id": "people/pappus",
+      "docname": "people/pappus",
+      "type": "person",
+      "title": "Pappus",
+      "url": "https://geometor.github.io/wildberger/people/pappus.html",
+      "description": "Author of the Synagoge (Collection), establishing projective cross-ratio invariance (W.22).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Pappus",
+      "facets": {
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus",
+        "pappus"
+      ]
+    },
+    "people/ptolemy": {
+      "id": "people/ptolemy",
+      "docname": "people/ptolemy",
+      "type": "person",
+      "title": "Ptolemy",
+      "url": "https://geometor.github.io/wildberger/people/ptolemy.html",
+      "description": "Author of the Almagest, whose cyclic quadrilateral diagonal theorem becomes mathcal{A}(Q_{12}Q_{34}, Q_{23}Q_{14}, Q_{13}Q_{24}) = 0 (W.18).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Ptolemy",
+      "facets": {
+        "site_url": "https://geometor.github.io/ptolemy/",
+        "github_url": "https://github.com/geometor/ptolemy"
+      },
+      "labels": [
+        "person-ptolemy",
+        "ptolemy"
+      ]
+    },
+    "people/pythagoras": {
+      "id": "people/pythagoras",
+      "docname": "people/pythagoras",
+      "type": "person",
+      "title": "Pythagoras",
+      "url": "https://geometor.github.io/wildberger/people/pythagoras.html",
+      "description": "Ancient Greek philosopher-geometer associated with Law I of Rational Trigonometry (Q_1 + Q_2 = Q_3 iff s_3 = 1).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Pythagoras",
+      "labels": [
+        "person-pythagoras",
+        "pythagoras"
+      ]
+    },
+    "people/regiomontanus": {
+      "id": "people/regiomontanus",
+      "docname": "people/regiomontanus",
+      "type": "person",
+      "title": "Regiomontanus",
+      "url": "https://geometor.github.io/wildberger/people/regiomontanus.html",
+      "description": "Renaissance astronomer and mathematician who posed the 1471 extremal viewing-angle problem solved algebraically in W.24.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Regiomontanus",
+      "labels": [
+        "person-regiomontanus",
+        "regiomontanus"
+      ]
+    },
+    "people/seelig": {
+      "id": "people/seelig",
+      "docname": "people/seelig",
+      "type": "person",
+      "title": "Seelig",
+      "url": "https://geometor.github.io/wildberger/people/seelig.html",
+      "description": "Compiler of the archival notebooks and spreadsheets preserved in geometor/fundamentals.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Seelig",
+      "labels": [
+        "person-seelig",
+        "seelig"
+      ]
+    },
+    "people/snellius": {
+      "id": "people/snellius",
+      "docname": "people/snellius",
+      "type": "person",
+      "title": "Snellius",
+      "url": "https://geometor.github.io/wildberger/people/snellius.html",
+      "description": "Dutch astronomer and geodesist who pioneered triangulation resection (1615, W.25) and the law of refraction (n_1^2 s_1 = n_2^2 s_2, W.26).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Snellius",
+      "labels": [
+        "person-snellius",
+        "snellius"
+      ]
+    },
+    "people/stewart": {
+      "id": "people/stewart",
+      "docname": "people/stewart",
+      "type": "person",
+      "title": "Stewart",
+      "url": "https://geometor.github.io/wildberger/people/stewart.html",
+      "description": "Scottish geometer who published Stewart’s cevian theorem (Some General Theorems, 1746, W.13).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Stewart",
+      "labels": [
+        "person-stewart",
+        "stewart"
+      ]
+    },
+    "people/taylor": {
+      "id": "people/taylor",
+      "docname": "people/taylor",
+      "type": "person",
+      "title": "Taylor",
+      "url": "https://geometor.github.io/wildberger/people/taylor.html",
+      "description": "English mathematician whose polynomial shift expansion defines derivative-free algebraic tangents to conics (W.21).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Taylor",
+      "labels": [
+        "person-taylor",
+        "taylor"
+      ]
+    },
+    "people/wildberger": {
+      "id": "people/wildberger",
+      "docname": "people/wildberger",
+      "type": "person",
+      "title": "Wildberger",
+      "url": "https://geometor.github.io/wildberger/people/wildberger.html",
+      "description": "Canadian-Australian pure mathematician and Associate Professor at the School of Mathematics and Statistics, UNSW Sydney. Creator of Rational Trigonometry and Universal Geometry (Divine Proportions: Ra",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Wildberger",
+      "facets": {
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger"
+      },
+      "labels": [
+        "person-wildberger",
+        "wildberger"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/wildberger/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/wildberger-2005-divine-proportions": {
+      "id": "sources/wildberger-2005-divine-proportions",
+      "docname": "sources/wildberger-2005-divine-proportions",
+      "type": "source_record",
+      "title": "Divine Proportions: Rational Trigonometry to Universal Geometry (2005)",
+      "url": "https://geometor.github.io/wildberger/sources/wildberger-2005-divine-proportions.html",
+      "description": "321-page study reference for Rational Trigonometry laws formalized in SymPy.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Divine Proportions: Rational Trigonometry to Universal Geometry (2005)",
+      "facets": {
+        "author": "Norman J. Wildberger",
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "era": "17 U.S.C. § 102(b) Catalog",
+        "site_url": "https://geometor.github.io/wildberger/",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-wildberger-2005-divine-proportions"
+      ]
+    },
+    "topics/index": {
+      "id": "topics/index",
+      "docname": "topics/index",
+      "type": "book",
+      "title": "Principles of Rational Trigonometry",
+      "url": "https://geometor.github.io/wildberger/topics/",
+      "subtitle": "Inspired by Norman J. Wildberger — 28 Executable Principles (W.01–W.28)",
+      "description": "A 28-principle executable codex formalizing Rational Trigonometry, Universal Geometry, and Chromogeometry in exact SymPy algebra and interactive vector models.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-01.svg",
+      "image_alt": "Principles of Rational Trigonometry",
+      "facets": {
+        "author": "Norman J. Wildberger • Formalized by GEOMETOR",
+        "year": "2005",
+        "year_sort": 2005,
+        "year_label": "2005–2026",
+        "year_display": "2005–2026"
+      },
+      "labels": [
+        "topics"
+      ]
+    },
+    "topics/w-01/code": {
+      "id": "topics/w-01/code",
+      "docname": "topics/w-01/code",
+      "type": "article",
+      "title": "W.01 Planar Points, Line Proportions & Incidence Determinants — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-01/code.html",
+      "description": "Over any field F of characteristic not equal to 2, a planar point is an ordered pair A = [x, y] and a planar line is a homogeneous 3-proportion l = <a : b : c> with (a, b) != (0, 0) representing ax + by + c = 0; three points are collinear…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-01.svg",
+      "image_alt": "W.01 Planar Points, Line Proportions & Incidence Determinants — Code"
+    },
+    "topics/w-01/index": {
+      "id": "topics/w-01/index",
+      "docname": "topics/w-01/index",
+      "type": "topic",
+      "title": "W.01 Planar Points, Line Proportions & Incidence Determinants",
+      "url": "https://geometor.github.io/wildberger/topics/w-01/",
+      "description": "Field-Independent Coordinate Incidence, Parallels, and Altitudes",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-01.svg",
+      "image_alt": "W.01 Planar Points, Line Proportions & Incidence Determinants",
+      "facets": {
+        "tags": [
+          "proportions",
+          "lines",
+          "determinants",
+          "collinearity",
+          "concurrency",
+          "altitude"
+        ],
+        "categories": [
+          "Affine & Projective Incidence"
+        ]
+      },
+      "labels": [
+        "w-01"
+      ]
+    },
+    "topics/w-02/code": {
+      "id": "topics/w-02/code",
+      "docname": "topics/w-02/code",
+      "type": "article",
+      "title": "W.02 Lineations, Central Rotations & Reflections in Lines — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-02/code.html",
+      "description": "For any non-null line l = <a : b : c> over a field F (char F != 2), the reflection sigma_l maps every point A = [x, y] and every line m = <a_2 : b_2 : c_2> to exact rational images whose denominators depend only on the quadratic norm a^2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-02.svg",
+      "image_alt": "W.02 Lineations, Central Rotations & Reflections in Lines — Code"
+    },
+    "topics/w-02/index": {
+      "id": "topics/w-02/index",
+      "docname": "topics/w-02/index",
+      "type": "topic",
+      "title": "W.02 Lineations, Central Rotations & Reflections in Lines",
+      "url": "https://geometor.github.io/wildberger/topics/w-02/",
+      "description": "Square-Root-Free Point and Line Reflections Across Arbitrary Non-Null Axes",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-02.svg",
+      "image_alt": "W.02 Lineations, Central Rotations & Reflections in Lines",
+      "facets": {
+        "tags": [
+          "reflections",
+          "rotations",
+          "lineations",
+          "symmetry",
+          "isometries"
+        ],
+        "categories": [
+          "Isometries & Lineations"
+        ]
+      },
+      "labels": [
+        "w-02"
+      ]
+    },
+    "topics/w-03/code": {
+      "id": "topics/w-03/code",
+      "docname": "topics/w-03/code",
+      "type": "article",
+      "title": "W.03 Quadrance, Midpoints & Point-to-Line Separation — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-03/code.html",
+      "description": "The quadrance between A_1 = [x_1, y_1] and A_2 = [x_2, y_2] is the quadratic form Q(A_1, A_2) = (x_2 - x_1)^2 + (y_2 - y_1)^2; midpoint M divides the quadrance by 4, the locus Q(X, A_1) = Q(X, A_2) is the linear perpendicular bisector…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-03.svg",
+      "image_alt": "W.03 Quadrance, Midpoints & Point-to-Line Separation — Code"
+    },
+    "topics/w-03/index": {
+      "id": "topics/w-03/index",
+      "docname": "topics/w-03/index",
+      "type": "topic",
+      "title": "W.03 Quadrance, Midpoints & Point-to-Line Separation",
+      "url": "https://geometor.github.io/wildberger/topics/w-03/",
+      "description": "Replacing Irrational Euclidean Distance with Exact Quadratic Point Separation",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-03.svg",
+      "image_alt": "W.03 Quadrance, Midpoints & Point-to-Line Separation",
+      "facets": {
+        "tags": [
+          "quadrance",
+          "midpoint",
+          "parallelogram",
+          "perpendicular bisector",
+          "null line"
+        ],
+        "categories": [
+          "Foundational Quadratic Invariants"
+        ]
+      },
+      "labels": [
+        "w-03"
+      ]
+    },
+    "topics/w-04/code": {
+      "id": "topics/w-04/code",
+      "docname": "topics/w-04/code",
+      "type": "article",
+      "title": "W.04 Spread, Cross, Twist & Line Separation Ratios — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-04/code.html",
+      "description": "For two non-null lines l_1 = <a_1 : b_1 : c_1> and l_2 = <a_2 : b_2 : c_2>, the spread s(l_1, l_2) = (a_1b_2 - a_2b_1)^2 / ((a_1^2 + b_1^2)(a_2^2 + b_2^2)) depends only on the unoriented lines, vanishes iff l_1 || l_2, equals 1 iff l_1…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-04.svg",
+      "image_alt": "W.04 Spread, Cross, Twist & Line Separation Ratios — Code"
+    },
+    "topics/w-04/index": {
+      "id": "topics/w-04/index",
+      "docname": "topics/w-04/index",
+      "type": "topic",
+      "title": "W.04 Spread, Cross, Twist & Line Separation Ratios",
+      "url": "https://geometor.github.io/wildberger/topics/w-04/",
+      "description": "Algebraic Separation of Unoriented Lines Replacing Transcendental Angle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-04.svg",
+      "image_alt": "W.04 Spread, Cross, Twist & Line Separation Ratios",
+      "facets": {
+        "tags": [
+          "spread",
+          "cross",
+          "twist",
+          "turn",
+          "complementary spreads"
+        ],
+        "categories": [
+          "Foundational Quadratic Invariants"
+        ]
+      },
+      "labels": [
+        "w-04"
+      ]
+    },
+    "topics/w-05/code": {
+      "id": "topics/w-05/code",
+      "docname": "topics/w-05/code",
+      "type": "article",
+      "title": "W.05 Spread Polynomials S_n(s) & Pentagonal Golden Spreads — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-05/code.html",
+      "description": "The integer-coefficient spread polynomials S_0(s) = 0, S_1(s) = s, S_n(s) = 2(1 - 2s)S_{n-1}(s) - S_{n-2}(s) + 2s satisfy the semigroup composition law S_n(S_m(s)) = S_{nm}(s) over every commutative ring, and the fivefold polynomial…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-05.svg",
+      "image_alt": "W.05 Spread Polynomials S_n(s) & Pentagonal Golden Spreads — Code"
+    },
+    "topics/w-05/index": {
+      "id": "topics/w-05/index",
+      "docname": "topics/w-05/index",
+      "type": "topic",
+      "title": "W.05 Spread Polynomials S_n(s) & Pentagonal Golden Spreads",
+      "url": "https://geometor.github.io/wildberger/topics/w-05/",
+      "description": "Universal Chebyshev Analogues, Semigroup Composition, and Exact Golden Roots",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-05.svg",
+      "image_alt": "W.05 Spread Polynomials S_n(s) & Pentagonal Golden Spreads",
+      "facets": {
+        "tags": [
+          "spread polynomials",
+          "Chebyshev",
+          "logistic map",
+          "golden ratio",
+          "pentagon"
+        ],
+        "categories": [
+          "Polynomial Families & Golden Proportion"
+        ]
+      },
+      "labels": [
+        "w-05"
+      ]
+    },
+    "topics/w-06/code": {
+      "id": "topics/w-06/code",
+      "docname": "topics/w-06/code",
+      "type": "article",
+      "title": "W.06 Law I: Pythagoras’ Theorem & Right Triangle Invariants — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-06/code.html",
+      "description": "For any three non-collinear points A_1, A_2, A_3 over a field F (char F != 2) with non-null lines A_1 A_3 and A_2 A_3, the lines A_1 A_3 and A_2 A_3 are perpendicular (s_3 = 1) if and only if Q(A_2, A_3) + Q(A_1, A_3) = Q(A_1, A_2), in…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-06.svg",
+      "image_alt": "W.06 Law I: Pythagoras’ Theorem & Right Triangle Invariants — Code"
+    },
+    "topics/w-06/index": {
+      "id": "topics/w-06/index",
+      "docname": "topics/w-06/index",
+      "type": "topic",
+      "title": "W.06 Law I: Pythagoras’ Theorem & Right Triangle Invariants",
+      "url": "https://geometor.github.io/wildberger/topics/w-06/",
+      "description": "Equivalence of Perpendicularity (s_3 = 1) and Additive Quadrances (Q_1 + Q_2 = Q_3)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-06.svg",
+      "image_alt": "W.06 Law I: Pythagoras’ Theorem & Right Triangle Invariants",
+      "facets": {
+        "tags": [
+          "Pythagoras",
+          "right triangle",
+          "right midpoint",
+          "quadrea",
+          "Egyptian triangle"
+        ],
+        "categories": [
+          "The Five Fundamental Laws"
+        ]
+      },
+      "labels": [
+        "w-06"
+      ]
+    },
+    "topics/w-07/code": {
+      "id": "topics/w-07/code",
+      "docname": "topics/w-07/code",
+      "type": "article",
+      "title": "W.07 Law II: Triple Quad Formula, Archimedes’ Function & Quadrea — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-07/code.html",
+      "description": "Three planar points A_1, A_2, A_3 with pairwise quadrances Q_1, Q_2, Q_3 are collinear if and only if Archimedes’ symmetric quadratic form A(Q_1, Q_2, Q_3) = (Q_1 + Q_2 + Q_3)^2 - 2(Q_1^2 + Q_2^2 + Q_3^2) vanishes; for any triangle…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-07.svg",
+      "image_alt": "W.07 Law II: Triple Quad Formula, Archimedes’ Function & Quadrea — Code"
+    },
+    "topics/w-07/index": {
+      "id": "topics/w-07/index",
+      "docname": "topics/w-07/index",
+      "type": "topic",
+      "title": "W.07 Law II: Triple Quad Formula, Archimedes’ Function & Quadrea",
+      "url": "https://geometor.github.io/wildberger/topics/w-07/",
+      "description": "Polynomial Collinearity Criterion and Radical-Free Triangle Area Algebra",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-07.svg",
+      "image_alt": "W.07 Law II: Triple Quad Formula, Archimedes’ Function & Quadrea",
+      "facets": {
+        "tags": [
+          "Triple Quad Formula",
+          "quadrea",
+          "Archimedes",
+          "Heron",
+          "collinearity"
+        ],
+        "categories": [
+          "The Five Fundamental Laws"
+        ]
+      },
+      "labels": [
+        "w-07"
+      ]
+    },
+    "topics/w-08/code": {
+      "id": "topics/w-08/code",
+      "docname": "topics/w-08/code",
+      "type": "article",
+      "title": "W.08 Law III: The Spread Law & Extended Circumquadrance Law — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-08/code.html",
+      "description": "In any non-null triangle A_1 A_2 A_3 with side quadrances Q_1, Q_2, Q_3, vertex spreads s_1, s_2, s_3, quadrea A, and circumquadrance K, the ratios of spread to opposite quadrance are equal: s_1 / Q_1 = s_2 / Q_2 = s_3 / Q_3 = A / (4 Q_1…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-08.svg",
+      "image_alt": "W.08 Law III: The Spread Law & Extended Circumquadrance Law — Code"
+    },
+    "topics/w-08/index": {
+      "id": "topics/w-08/index",
+      "docname": "topics/w-08/index",
+      "type": "topic",
+      "title": "W.08 Law III: The Spread Law & Extended Circumquadrance Law",
+      "url": "https://geometor.github.io/wildberger/topics/w-08/",
+      "description": "Exact Rational Proportionality of Vertex Spreads and Opposite Quadrances",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-08.svg",
+      "image_alt": "W.08 Law III: The Spread Law & Extended Circumquadrance Law",
+      "facets": {
+        "tags": [
+          "Spread Law",
+          "circumquadrance",
+          "sine law",
+          "extended spread law"
+        ],
+        "categories": [
+          "The Five Fundamental Laws"
+        ]
+      },
+      "labels": [
+        "w-08"
+      ]
+    },
+    "topics/w-09/code": {
+      "id": "topics/w-09/code",
+      "docname": "topics/w-09/code",
+      "type": "article",
+      "title": "W.09 Law IV: The Cross Law & Quadrea-Spread Identity — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-09/code.html",
+      "description": "In any triangle A_1 A_2 A_3 with non-null sides Q_1, Q_2 meeting with spread s_3 and cross c_3 = 1 - s_3 at vertex A_3, the quadrances satisfy (Q_1 + Q_2 - Q_3)^2 = 4 Q_1 Q_2 (1 - s_3) = 4 Q_1 Q_2 c_3, equivalently A(Q_1, Q_2, Q_3) = 4…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-09.svg",
+      "image_alt": "W.09 Law IV: The Cross Law & Quadrea-Spread Identity — Code"
+    },
+    "topics/w-09/index": {
+      "id": "topics/w-09/index",
+      "docname": "topics/w-09/index",
+      "type": "topic",
+      "title": "W.09 Law IV: The Cross Law & Quadrea-Spread Identity",
+      "url": "https://geometor.github.io/wildberger/topics/w-09/",
+      "description": "Quadratic Replacement for the Law of Cosines Without Ambiguous Angle Signs",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-09.svg",
+      "image_alt": "W.09 Law IV: The Cross Law & Quadrea-Spread Identity",
+      "facets": {
+        "tags": [
+          "Cross Law",
+          "cosine law",
+          "cross",
+          "quadrea spread"
+        ],
+        "categories": [
+          "The Five Fundamental Laws"
+        ]
+      },
+      "labels": [
+        "w-09"
+      ]
+    },
+    "topics/w-10/code": {
+      "id": "topics/w-10/code",
+      "docname": "topics/w-10/code",
+      "type": "article",
+      "title": "W.10 Law V: Triple Spread, Triple Cross & Quadruple Spread Formulas — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-10/code.html",
+      "description": "For any three coplanar non-null lines l_1, l_2, l_3 with pairwise spreads s_1, s_2, s_3 and crosses c_i = 1 - s_i, the spreads satisfy the cubic Triple Spread Formula (s_1 + s_2 + s_3)^2 = 2(s_1^2 + s_2^2 + s_3^2) + 4s_1s_2s_3 and the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-10.svg",
+      "image_alt": "W.10 Law V: Triple Spread, Triple Cross & Quadruple Spread Formulas — Code"
+    },
+    "topics/w-10/index": {
+      "id": "topics/w-10/index",
+      "docname": "topics/w-10/index",
+      "type": "topic",
+      "title": "W.10 Law V: Triple Spread, Triple Cross & Quadruple Spread Formulas",
+      "url": "https://geometor.github.io/wildberger/topics/w-10/",
+      "description": "Cubic Polynomial Harmony Replacing theta_1 + theta_2 + theta_3 = pi",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-10.svg",
+      "image_alt": "W.10 Law V: Triple Spread, Triple Cross & Quadruple Spread Formulas",
+      "facets": {
+        "tags": [
+          "Triple Spread Formula",
+          "triple cross",
+          "quadruple spread",
+          "angle sum"
+        ],
+        "categories": [
+          "The Five Fundamental Laws"
+        ]
+      },
+      "labels": [
+        "w-10"
+      ]
+    },
+    "topics/w-11/code": {
+      "id": "topics/w-11/code",
+      "docname": "topics/w-11/code",
+      "type": "article",
+      "title": "W.11 Isosceles, Equilateral & Kepler’s Golden Right Triangle — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-11/code.html",
+      "description": "In a non-null triangle, Q_1 = Q_2 iff s_1 = s_2 (with apex spread s_3 = (Q_3/Q_1)(1 - Q_3/(4Q_1))), and Q_1 = Q_2 = Q_3 iff s_1 = s_2 = s_3 = 3/4; in Kepler’s Golden Right Triangle with side lengths (1, sqrt(phi), phi), the nested radical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-11.svg",
+      "image_alt": "W.11 Isosceles, Equilateral & Kepler’s Golden Right Triangle — Code"
+    },
+    "topics/w-11/index": {
+      "id": "topics/w-11/index",
+      "docname": "topics/w-11/index",
+      "type": "topic",
+      "title": "W.11 Isosceles, Equilateral & Kepler’s Golden Right Triangle",
+      "url": "https://geometor.github.io/wildberger/topics/w-11/",
+      "description": "Pons Asinorum, the 3/4 Equilateral Spread, and Pure Golden Powers Q = (1, phi, phi^2)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-11.svg",
+      "image_alt": "W.11 Isosceles, Equilateral & Kepler’s Golden Right Triangle",
+      "facets": {
+        "tags": [
+          "isosceles",
+          "equilateral",
+          "Kepler triangle",
+          "golden ratio",
+          "Pons Asinorum"
+        ],
+        "categories": [
+          "Special & Golden Triangles"
+        ]
+      },
+      "labels": [
+        "w-11"
+      ]
+    },
+    "topics/w-12/code": {
+      "id": "topics/w-12/code",
+      "docname": "topics/w-12/code",
+      "type": "article",
+      "title": "W.12 Vertex Bisectors, Square Vertices & The Four Incenters — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-12/code.html",
+      "description": "The locus of points X having equal quadrance Q(X, l_1) = Q(X, l_2) to two intersecting non-null lines l_1, l_2 splits into two orthogonal vertex bisectors over F if and only if (a_1^2 + b_1^2)(a_2^2 + b_2^2) is a square in F; when two…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-12.svg",
+      "image_alt": "W.12 Vertex Bisectors, Square Vertices & The Four Incenters — Code"
+    },
+    "topics/w-12/index": {
+      "id": "topics/w-12/index",
+      "docname": "topics/w-12/index",
+      "type": "topic",
+      "title": "W.12 Vertex Bisectors, Square Vertices & The Four Incenters",
+      "url": "https://geometor.github.io/wildberger/topics/w-12/",
+      "description": "Number-Theoretic Criterion for Rational Bisectors and Symmetric Inquadrances",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-12.svg",
+      "image_alt": "W.12 Vertex Bisectors, Square Vertices & The Four Incenters",
+      "facets": {
+        "tags": [
+          "vertex bisector",
+          "square vertex",
+          "incenter",
+          "inquadrance",
+          "excenters"
+        ],
+        "categories": [
+          "Triangle Centers & Number Theory"
+        ]
+      },
+      "labels": [
+        "w-12"
+      ]
+    },
+    "topics/w-13/code": {
+      "id": "topics/w-13/code",
+      "docname": "topics/w-13/code",
+      "type": "article",
+      "title": "W.13 Stewart’s Theorem, Median Quadrances & The Centroid — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-13/code.html",
+      "description": "For any affine point D = (1 - lambda)A_1 + lambdaA_2 on side A_1 A_2 of triangle A_1 A_2 A_3, the cevian quadrance satisfies Q(A_3, D) = (1 - lambda)Q_2 + lambdaQ_1 - lambda(1 - lambda)Q_3; at lambda = 1/2, the median quadrance satisfies…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-13.svg",
+      "image_alt": "W.13 Stewart’s Theorem, Median Quadrances & The Centroid — Code"
+    },
+    "topics/w-13/index": {
+      "id": "topics/w-13/index",
+      "docname": "topics/w-13/index",
+      "type": "topic",
+      "title": "W.13 Stewart’s Theorem, Median Quadrances & The Centroid",
+      "url": "https://geometor.github.io/wildberger/topics/w-13/",
+      "description": "Exact Quadratic Cevian Laws, Apollonius’ Identity, and X(2) Concurrency",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-13.svg",
+      "image_alt": "W.13 Stewart’s Theorem, Median Quadrances & The Centroid",
+      "facets": {
+        "tags": [
+          "Stewart’s theorem",
+          "medians",
+          "Apollonius",
+          "centroid",
+          "medial triangle"
+        ],
+        "categories": [
+          "Proportions",
+          "Cevians & Medians"
+        ]
+      },
+      "labels": [
+        "w-13"
+      ]
+    },
+    "topics/w-14/code": {
+      "id": "topics/w-14/code",
+      "docname": "topics/w-14/code",
+      "type": "article",
+      "title": "W.14 Menelaus, Ceva & The Alternate Spreads Theorem — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-14/code.html",
+      "description": "If either a transversal line l cuts the sidelines A_2 A_3, A_3 A_1, A_1 A_2 of a non-null triangle at B_1, B_2, B_3 (Menelaus) or three cevians through a point A_0 meet the opposite sidelines at B_1, B_2, B_3 (Ceva), then the six segment…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-14.svg",
+      "image_alt": "W.14 Menelaus, Ceva & The Alternate Spreads Theorem — Code"
+    },
+    "topics/w-14/index": {
+      "id": "topics/w-14/index",
+      "docname": "topics/w-14/index",
+      "type": "topic",
+      "title": "W.14 Menelaus, Ceva & The Alternate Spreads Theorem",
+      "url": "https://geometor.github.io/wildberger/topics/w-14/",
+      "description": "Multiplicative Quadrance and Spread Balance for Collinearity and Concurrency",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-14.svg",
+      "image_alt": "W.14 Menelaus, Ceva & The Alternate Spreads Theorem",
+      "facets": {
+        "tags": [
+          "Menelaus’ theorem",
+          "Ceva’s theorem",
+          "alternate spreads",
+          "cevians",
+          "transversal"
+        ],
+        "categories": [
+          "Projective & Cevian Proportions"
+        ]
+      },
+      "labels": [
+        "w-14"
+      ]
+    },
+    "topics/w-15/code": {
+      "id": "topics/w-15/code",
+      "docname": "topics/w-15/code",
+      "type": "article",
+      "title": "W.15 Circumcenter, Orthocenter & Universal Affine Barycentrics — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-15/code.html",
+      "description": "Every non-null triangle A_1 A_2 A_3 over a field F (char F != 2) has a unique circumcenter C at the intersection of its side perpendicular bisectors and a unique orthocenter O at the intersection of its altitudes, with affine barycentric…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-15.svg",
+      "image_alt": "W.15 Circumcenter, Orthocenter & Universal Affine Barycentrics — Code"
+    },
+    "topics/w-15/index": {
+      "id": "topics/w-15/index",
+      "docname": "topics/w-15/index",
+      "type": "topic",
+      "title": "W.15 Circumcenter, Orthocenter & Universal Affine Barycentrics",
+      "url": "https://geometor.github.io/wildberger/topics/w-15/",
+      "description": "Radical-Free Coordinates for X(3), X(4), and Orthic Bisector Symmetry",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-15.svg",
+      "image_alt": "W.15 Circumcenter, Orthocenter & Universal Affine Barycentrics",
+      "facets": {
+        "tags": [
+          "circumcenter",
+          "orthocenter",
+          "orthic triangle",
+          "barycentric",
+          "Conway notation"
+        ],
+        "categories": [
+          "Triangle Centers & Classical Lines"
+        ]
+      },
+      "labels": [
+        "w-15"
+      ]
+    },
+    "topics/w-16/code": {
+      "id": "topics/w-16/code",
+      "docname": "topics/w-16/code",
+      "type": "article",
+      "title": "W.16 The Euler Line & Nine-Point Circle Over Arbitrary Fields — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-16/code.html",
+      "description": "In any non-null triangle A_1 A_2 A_3 over a field F (char F != 2), the nine-point center N = (C + O)/2 satisfies 2N - C = O (and 3G = 2C + O when char F != 3), placing C, G, N, O on the Euler line with quadrance proportions Q(C, G) : Q(C…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-16.svg",
+      "image_alt": "W.16 The Euler Line & Nine-Point Circle Over Arbitrary Fields — Code"
+    },
+    "topics/w-16/index": {
+      "id": "topics/w-16/index",
+      "docname": "topics/w-16/index",
+      "type": "topic",
+      "title": "W.16 The Euler Line & Nine-Point Circle Over Arbitrary Fields",
+      "url": "https://geometor.github.io/wildberger/topics/w-16/",
+      "description": "Exact Collinearity of C, G, N, O and the K/4 Nine-Point Circle in Q and F_p",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-16.svg",
+      "image_alt": "W.16 The Euler Line & Nine-Point Circle Over Arbitrary Fields",
+      "facets": {
+        "tags": [
+          "Euler line",
+          "nine-point circle",
+          "nine-point center",
+          "Feuerbach",
+          "finite fields"
+        ],
+        "categories": [
+          "Triangle Centers & Classical Circles"
+        ]
+      },
+      "labels": [
+        "w-16"
+      ]
+    },
+    "topics/w-17/code": {
+      "id": "topics/w-17/code",
+      "docname": "topics/w-17/code",
+      "type": "article",
+      "title": "W.17 Circle Geometry: Subtended Spreads, Secant Products & Rational Points — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-17/code.html",
+      "description": "On a circle Q(X, O_c) = K over F, a diameter subtends spread 1 at every other circle point (Thales), any chord P_1 P_2 subtends constant spread s_3 at the circumference with Q(P_1, P_2) = 4Ks_3 and central spread s(O_c P_1, O_c P_2) =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-17.svg",
+      "image_alt": "W.17 Circle Geometry: Subtended Spreads, Secant Products & Rational Points — Code"
+    },
+    "topics/w-17/index": {
+      "id": "topics/w-17/index",
+      "docname": "topics/w-17/index",
+      "type": "topic",
+      "title": "W.17 Circle Geometry: Subtended Spreads, Secant Products & Rational Points",
+      "url": "https://geometor.github.io/wildberger/topics/w-17/",
+      "description": "Thales’ Right-Diameter Law, Inscribed Spread s_2(s), and Stereographic Parametrization",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-17.svg",
+      "image_alt": "W.17 Circle Geometry: Subtended Spreads, Secant Products & Rational Points",
+      "facets": {
+        "tags": [
+          "Thales",
+          "inscribed spread",
+          "power of a point",
+          "rational circle",
+          "stereographic"
+        ],
+        "categories": [
+          "Circle Geometry & Rational Parametrization"
+        ]
+      },
+      "labels": [
+        "w-17"
+      ]
+    },
+    "topics/w-18/code": {
+      "id": "topics/w-18/code",
+      "docname": "topics/w-18/code",
+      "type": "article",
+      "title": "W.18 Cyclic Quadrilaterals, Ptolemy & Euler’s Four-Point Relation — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-18/code.html",
+      "description": "Four non-collinear points A_1, A_2, A_3, A_4 on a circle c satisfy equal opposite spreads s(A_1 A_2, A_1 A_4) = s(A_3 A_2, A_3 A_4), Ptolemy’s Triple-Quad Law A(Q_12Q_34, Q_23Q_14, Q_13Q_24) = 0 among product quadrances, and the cyclic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-18.svg",
+      "image_alt": "W.18 Cyclic Quadrilaterals, Ptolemy & Euler’s Four-Point Relation — Code"
+    },
+    "topics/w-18/index": {
+      "id": "topics/w-18/index",
+      "docname": "topics/w-18/index",
+      "type": "topic",
+      "title": "W.18 Cyclic Quadrilaterals, Ptolemy & Euler’s Four-Point Relation",
+      "url": "https://geometor.github.io/wildberger/topics/w-18/",
+      "description": "Opposite-Spread Equality, Radical-Free Brahmagupta/Robbins, and Determinant Cocircularity",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-18.svg",
+      "image_alt": "W.18 Cyclic Quadrilaterals, Ptolemy & Euler’s Four-Point Relation",
+      "facets": {
+        "tags": [
+          "cyclic quadrilateral",
+          "Quadruple Quad Formula",
+          "Brahmagupta",
+          "Ptolemy",
+          "Euler four-point"
+        ],
+        "categories": [
+          "Cyclic Polygons & Four-Point Invariants"
+        ]
+      },
+      "labels": [
+        "w-18"
+      ]
+    },
+    "topics/w-19/code": {
+      "id": "topics/w-19/code",
+      "docname": "topics/w-19/code",
+      "type": "article",
+      "title": "W.19 Regular Stars, Golden Pentagons & Finite-Field Polygons — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-19/code.html",
+      "description": "A regular n-star of lines has consecutive spread s satisfying S_n(s) = 0; for n = 5, a regular pentagon P_0..P_4 has side-to-diagonal spread alpha = (5 - sqrt(5))/8 = (3 - phi)/4, exterior/star spread beta = (5 + sqrt(5))/8 = (2 + phi)/4…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-19.svg",
+      "image_alt": "W.19 Regular Stars, Golden Pentagons & Finite-Field Polygons — Code"
+    },
+    "topics/w-19/index": {
+      "id": "topics/w-19/index",
+      "docname": "topics/w-19/index",
+      "type": "topic",
+      "title": "W.19 Regular Stars, Golden Pentagons & Finite-Field Polygons",
+      "url": "https://geometor.github.io/wildberger/topics/w-19/",
+      "description": "Exact Golden Quadrance Ratios Q_diag / Q_side = phi^2 and Rational Pentagons Over F_19",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-19.svg",
+      "image_alt": "W.19 Regular Stars, Golden Pentagons & Finite-Field Polygons",
+      "facets": {
+        "tags": [
+          "regular pentagon",
+          "pentagram",
+          "golden ratio",
+          "finite field",
+          "GF(19)",
+          "spread sequence"
+        ],
+        "categories": [
+          "Regular Polygons",
+          "Golden Stars & Finite Fields"
+        ]
+      },
+      "labels": [
+        "w-19"
+      ]
+    },
+    "topics/w-20/code": {
+      "id": "topics/w-20/code",
+      "docname": "topics/w-20/code",
+      "type": "article",
+      "title": "W.20 Metrical Conics: Circles, Ribbons, Parabolas, Quadrolas & Grammolas — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-20/code.html",
+      "description": "A conic is the zero locus of a quadratic polynomial proportion C = <a:b:c:d:e:f>; metrically, Q(X, l) = R defines a ribbon, Q(X, F_0) = Q(X, l_dir) defines a parabola, the squared-sum/difference bifocal locus A(Q(X, F_1), Q(X, F_2), S) =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-20.svg",
+      "image_alt": "W.20 Metrical Conics: Circles, Ribbons, Parabolas, Quadrolas & Grammolas — Code"
+    },
+    "topics/w-20/index": {
+      "id": "topics/w-20/index",
+      "docname": "topics/w-20/index",
+      "type": "topic",
+      "title": "W.20 Metrical Conics: Circles, Ribbons, Parabolas, Quadrolas & Grammolas",
+      "url": "https://geometor.github.io/wildberger/topics/w-20/",
+      "description": "Quadratic Focus-Directrix and Bifocal Loci Over Arbitrary Fields",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-20.svg",
+      "image_alt": "W.20 Metrical Conics: Circles, Ribbons, Parabolas, Quadrolas & Grammolas",
+      "facets": {
+        "tags": [
+          "conic",
+          "parabola",
+          "quadrola",
+          "grammola",
+          "ribbon",
+          "focus-directrix"
+        ],
+        "categories": [
+          "Metrical Conics & Quadratic Loci"
+        ]
+      },
+      "labels": [
+        "w-20"
+      ]
+    },
+    "topics/w-21/code": {
+      "id": "topics/w-21/code",
+      "docname": "topics/w-21/code",
+      "type": "article",
+      "title": "W.21 Taylor Conics, Algebraic Tangents & Optical Reflection Laws — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-21/code.html",
+      "description": "Translating any conic f(x, y) = 0 to a point A = [x_0, y_0] on the conic isolates a unique linear term l_1(x - x_0, y - y_0) = 0 defining its algebraic tangent t_tan without limits; for a parabola, t_tan is the perpendicular bisector of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-21.svg",
+      "image_alt": "W.21 Taylor Conics, Algebraic Tangents & Optical Reflection Laws — Code"
+    },
+    "topics/w-21/index": {
+      "id": "topics/w-21/index",
+      "docname": "topics/w-21/index",
+      "type": "topic",
+      "title": "W.21 Taylor Conics, Algebraic Tangents & Optical Reflection Laws",
+      "url": "https://geometor.github.io/wildberger/topics/w-21/",
+      "description": "Derivative-Free Tangent Proportions and Exact Equal-Spread Focal Reflections",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-21.svg",
+      "image_alt": "W.21 Taylor Conics, Algebraic Tangents & Optical Reflection Laws",
+      "facets": {
+        "tags": [
+          "Taylor conic",
+          "tangent",
+          "parabola reflection",
+          "quadrola reflection",
+          "optics"
+        ],
+        "categories": [
+          "Algebraic Tangents & Optical Reflection"
+        ]
+      },
+      "labels": [
+        "w-21"
+      ]
+    },
+    "topics/w-22/code": {
+      "id": "topics/w-22/code",
+      "docname": "topics/w-22/code",
+      "type": "article",
+      "title": "W.22 Projective Cross-Ratio, Harmonic Pencils & The Pappus Bridge — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-22/code.html",
+      "description": "If four concurrent lines r_1, r_2, r_3, r_4 through O_p meet a transversal l_a at collinear points A_1, A_2, A_3, A_4 and another transversal l_b at B_1, B_2, B_3, B_4, then the squared cross-ratio in quadrances (Q(A_1, A_3)Q(A_2, A_4)) /…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-22.svg",
+      "image_alt": "W.22 Projective Cross-Ratio, Harmonic Pencils & The Pappus Bridge — Code"
+    },
+    "topics/w-22/index": {
+      "id": "topics/w-22/index",
+      "docname": "topics/w-22/index",
+      "type": "topic",
+      "title": "W.22 Projective Cross-Ratio, Harmonic Pencils & The Pappus Bridge",
+      "url": "https://geometor.github.io/wildberger/topics/w-22/",
+      "description": "Exact Equivalence of Line-Pencil Spread Cross-Ratio and Point-Range Quadrance Cross-Ratio",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-22.svg",
+      "image_alt": "W.22 Projective Cross-Ratio, Harmonic Pencils & The Pappus Bridge",
+      "facets": {
+        "tags": [
+          "cross-ratio",
+          "harmonic range",
+          "projective invariance",
+          "Pappus",
+          "perspectivity"
+        ],
+        "categories": [
+          "Projective Geometry & Harmonic Ranges"
+        ]
+      },
+      "labels": [
+        "w-22"
+      ]
+    },
+    "topics/w-23/code": {
+      "id": "topics/w-23/code",
+      "docname": "topics/w-23/code",
+      "type": "article",
+      "title": "W.23 Chromogeometry & Universal Symmetric Bilinear Forms — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-23/code.html",
+      "description": "Replacing the Euclidean quadratic form with any non-degenerate symmetric bilinear form M on F^2 preserves all Five Laws of Rational Trigonometry; in Chromogeometry—pairing Blue (dx^2 + dy^2), Red (dx^2 - dy^2), and Green (2dxdy) metrics…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-23.svg",
+      "image_alt": "W.23 Chromogeometry & Universal Symmetric Bilinear Forms — Code"
+    },
+    "topics/w-23/index": {
+      "id": "topics/w-23/index",
+      "docname": "topics/w-23/index",
+      "type": "topic",
+      "title": "W.23 Chromogeometry & Universal Symmetric Bilinear Forms",
+      "url": "https://geometor.github.io/wildberger/topics/w-23/",
+      "description": "Harmonizing Blue Euclidean, Red Lorentzian, and Green Hyperbolic Triangle Centers",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-23.svg",
+      "image_alt": "W.23 Chromogeometry & Universal Symmetric Bilinear Forms",
+      "facets": {
+        "tags": [
+          "Chromogeometry",
+          "blue metric",
+          "red metric",
+          "green metric",
+          "Minkowski",
+          "Euler line"
+        ],
+        "categories": [
+          "Universal Bilinear Forms & Chromogeometry"
+        ]
+      },
+      "labels": [
+        "w-23"
+      ]
+    },
+    "topics/w-24/code": {
+      "id": "topics/w-24/code",
+      "docname": "topics/w-24/code",
+      "type": "article",
+      "title": "W.24 Exact Triangle Solvers & Surveying Triangulation — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-24/code.html",
+      "description": "Every classical triangle specification (QQQ, QQS, QSS, SQQ, and SSS up to scaling) reduces to linear or quadratic equations in quadrances and spreads with exact discriminant branching; applied to surveying, inaccessible heights and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-24.svg",
+      "image_alt": "W.24 Exact Triangle Solvers & Surveying Triangulation — Code"
+    },
+    "topics/w-24/index": {
+      "id": "topics/w-24/index",
+      "docname": "topics/w-24/index",
+      "type": "topic",
+      "title": "W.24 Exact Triangle Solvers & Surveying Triangulation",
+      "url": "https://geometor.github.io/wildberger/topics/w-24/",
+      "description": "Polynomial QQQ/QQS/QSS/SQQ Solvers, Inaccessible Heights, and Regiomontanus’ Extremum",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-24.svg",
+      "image_alt": "W.24 Exact Triangle Solvers & Surveying Triangulation",
+      "facets": {
+        "tags": [
+          "QQQ",
+          "QQS",
+          "QSS",
+          "SQQ",
+          "surveying",
+          "Regiomontanus",
+          "triangulation"
+        ],
+        "categories": [
+          "Practical Triangle Solvers & Surveying"
+        ]
+      },
+      "labels": [
+        "w-24"
+      ]
+    },
+    "topics/w-25/code": {
+      "id": "topics/w-25/code",
+      "docname": "topics/w-25/code",
+      "type": "article",
+      "title": "W.25 Snellius–Pothenot Resection & Hansen’s Surveying Problem — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-25/code.html",
+      "description": "In Snellius-Pothenot resection, an observer P measuring spreads to three known beacons A, B, C lies on the algebraic intersection of two subtended-spread conics; in Hansen’s problem, knowing one baseline quadrance Q(A, B) and four…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-25.svg",
+      "image_alt": "W.25 Snellius–Pothenot Resection & Hansen’s Surveying Problem — Code"
+    },
+    "topics/w-25/index": {
+      "id": "topics/w-25/index",
+      "docname": "topics/w-25/index",
+      "type": "topic",
+      "title": "W.25 Snellius–Pothenot Resection & Hansen’s Surveying Problem",
+      "url": "https://geometor.github.io/wildberger/topics/w-25/",
+      "description": "Exact Algebraic Coordinate Recovery from Unmeasured Stations via Spread Triples",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-25.svg",
+      "image_alt": "W.25 Snellius–Pothenot Resection & Hansen’s Surveying Problem",
+      "facets": {
+        "tags": [
+          "Snellius-Pothenot",
+          "resection",
+          "Hansen’s problem",
+          "surveying",
+          "Alternate Spreads"
+        ],
+        "categories": [
+          "Geodetic Resection & Two-Station Surveying"
+        ]
+      },
+      "labels": [
+        "w-25"
+      ]
+    },
+    "topics/w-26/code": {
+      "id": "topics/w-26/code",
+      "docname": "topics/w-26/code",
+      "type": "article",
+      "title": "W.26 Algebraic Physics: Projectile Parabolas, Snell’s Law & Relativity — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-26/code.html",
+      "description": "A Galilean projectile launched from O with initial speed-squared v^2 and elevation spread s traces a parabola whose apex height h = v^2s/(2g), horizontal range quadrance Q_range = 16(v^4/(4g^2))s(1 - s) = (v^4/g^2)S_2(s), and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-26.svg",
+      "image_alt": "W.26 Algebraic Physics: Projectile Parabolas, Snell’s Law & Relativity — Code"
+    },
+    "topics/w-26/index": {
+      "id": "topics/w-26/index",
+      "docname": "topics/w-26/index",
+      "type": "topic",
+      "title": "W.26 Algebraic Physics: Projectile Parabolas, Snell’s Law & Relativity",
+      "url": "https://geometor.github.io/wildberger/topics/w-26/",
+      "description": "Eliminating Transcendental Angles from Ballistics, Wave Refraction, and Lorentz Boosts",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-26.svg",
+      "image_alt": "W.26 Algebraic Physics: Projectile Parabolas, Snell’s Law & Relativity",
+      "facets": {
+        "tags": [
+          "projectile motion",
+          "parabola",
+          "Snell’s law",
+          "refraction",
+          "special relativity"
+        ],
+        "categories": [
+          "Algebraic Mechanics",
+          "Optics & Relativity"
+        ]
+      },
+      "labels": [
+        "w-26"
+      ]
+    },
+    "topics/w-27/code": {
+      "id": "topics/w-27/code",
+      "docname": "topics/w-27/code",
+      "type": "article",
+      "title": "W.27 3D Planes, De Gua’s Quadrea Law & Platonic Dihedral Spreads — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-27/code.html",
+      "description": "In 3D space over F, quadrance is Q(A_1, A_2) = dx^2 + dy^2 + dz^2, a right-corner tetrahedron satisfies De Gua’s Quadrea Theorem A_base = A_xy + A_yz + A_zx, and the dihedral (face) spreads of ALL FIVE regular Platonic solids—Tetrahedron…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-27.svg",
+      "image_alt": "W.27 3D Planes, De Gua’s Quadrea Law & Platonic Dihedral Spreads — Code"
+    },
+    "topics/w-27/index": {
+      "id": "topics/w-27/index",
+      "docname": "topics/w-27/index",
+      "type": "topic",
+      "title": "W.27 3D Planes, De Gua’s Quadrea Law & Platonic Dihedral Spreads",
+      "url": "https://geometor.github.io/wildberger/topics/w-27/",
+      "description": "Miraculous Cancellation of sqrt(5): Purely Rational Face Spreads 8/9, 1, 8/9, 4/9, 4/5",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-27.svg",
+      "image_alt": "W.27 3D Planes, De Gua’s Quadrea Law & Platonic Dihedral Spreads",
+      "facets": {
+        "tags": [
+          "Platonic solids",
+          "dihedral spread",
+          "De Gua",
+          "tetrahedron",
+          "icosahedron",
+          "dodecahedron"
+        ],
+        "categories": [
+          "3D Solid Geometry & The Five Platonic Solids"
+        ]
+      },
+      "labels": [
+        "w-27"
+      ]
+    },
+    "topics/w-28/code": {
+      "id": "topics/w-28/code",
+      "docname": "topics/w-28/code",
+      "type": "article",
+      "title": "W.28 Rational Polar Coordinates, Classical Curves & The Ellipson — Code",
+      "url": "https://geometor.github.io/wildberger/topics/w-28/code.html",
+      "description": "Replacing polar coordinates (r, theta) with rational polar coordinates [s, Q] where s = x^2 / (x^2 + y^2) (spread to the y-axis) and Q = x^2 + y^2 converts classical polar curves into exact polynomial relations—Bernoulli’s lemniscate s =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-28.svg",
+      "image_alt": "W.28 Rational Polar Coordinates, Classical Curves & The Ellipson — Code"
+    },
+    "topics/w-28/index": {
+      "id": "topics/w-28/index",
+      "docname": "topics/w-28/index",
+      "type": "topic",
+      "title": "W.28 Rational Polar Coordinates, Classical Curves & The Ellipson",
+      "url": "https://geometor.github.io/wildberger/topics/w-28/",
+      "description": "Parametrizing Curves by [s, Q] and Slicing the Cubic Triple-Spread Surface",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/wildberger/_images/w-28.svg",
+      "image_alt": "W.28 Rational Polar Coordinates, Classical Curves & The Ellipson",
+      "facets": {
+        "tags": [
+          "rational polar",
+          "lemniscate",
+          "cardioid",
+          "folium of Descartes",
+          "ellipson"
+        ],
+        "categories": [
+          "Rational Polar Coordinates & Algebraic Surfaces"
+        ]
+      },
+      "labels": [
+        "w-28"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/wildberger/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "about-wildberger": "about/index",
+    "bibliography": "bibliography",
+    "cite-wildberger2005": "bibliography",
+    "wildberger2005": "bibliography",
+    "cite-wildberger2007": "bibliography",
+    "wildberger2007": "bibliography",
+    "cite-wildberger2008": "bibliography",
+    "wildberger2008": "bibliography",
+    "cite-wildberger2009": "bibliography",
+    "wildberger2009": "bibliography",
+    "cite-artin1957": "bibliography",
+    "artin1957": "bibliography",
+    "cite-coxetergreitzer1967": "bibliography",
+    "coxetergreitzer1967": "bibliography",
+    "cite-euclidelements": "bibliography",
+    "euclidelements": "bibliography",
+    "cite-kimberling1998": "bibliography",
+    "kimberling1998": "bibliography",
+    "cite-pacioli1509": "bibliography",
+    "pacioli1509": "bibliography",
+    "cite-seelignotebooks": "bibliography",
+    "seelignotebooks": "bibliography",
+    "cite-snappertroyer1971": "bibliography",
+    "snappertroyer1971": "bibliography",
+    "glossary": "glossary",
+    "person-apollonius": "people/apollonius",
+    "apollonius": "people/apollonius",
+    "person-archimedes": "people/archimedes",
+    "archimedes": "people/archimedes",
+    "person-bernoulli": "people/bernoulli",
+    "bernoulli": "people/bernoulli",
+    "person-brahmagupta": "people/brahmagupta",
+    "brahmagupta": "people/brahmagupta",
+    "person-ceva": "people/ceva",
+    "ceva": "people/ceva",
+    "person-chebyshev": "people/chebyshev",
+    "chebyshev": "people/chebyshev",
+    "person-conway": "people/conway",
+    "conway": "people/conway",
+    "person-desargues": "people/desargues",
+    "desargues": "people/desargues",
+    "person-descartes": "people/descartes",
+    "descartes": "people/descartes",
+    "person-diocles": "people/diocles",
+    "diocles": "people/diocles",
+    "person-euclid": "people/euclid",
+    "euclid": "people/euclid",
+    "person-euler": "people/euler",
+    "euler": "people/euler",
+    "person-galileo": "people/galileo",
+    "galileo": "people/galileo",
+    "person-hansen": "people/hansen",
+    "hansen": "people/hansen",
+    "person-heron": "people/heron",
+    "heron": "people/heron",
+    "persons": "people/index",
+    "person-kepler": "people/kepler",
+    "kepler": "people/kepler",
+    "person-menelaus": "people/menelaus",
+    "menelaus": "people/menelaus",
+    "person-minkowski": "people/minkowski",
+    "minkowski": "people/minkowski",
+    "person-pacioli": "people/pacioli",
+    "pacioli": "people/pacioli",
+    "person-pappus": "people/pappus",
+    "pappus": "people/pappus",
+    "person-ptolemy": "people/ptolemy",
+    "ptolemy": "people/ptolemy",
+    "person-pythagoras": "people/pythagoras",
+    "pythagoras": "people/pythagoras",
+    "person-regiomontanus": "people/regiomontanus",
+    "regiomontanus": "people/regiomontanus",
+    "person-seelig": "people/seelig",
+    "seelig": "people/seelig",
+    "person-snellius": "people/snellius",
+    "snellius": "people/snellius",
+    "person-stewart": "people/stewart",
+    "stewart": "people/stewart",
+    "person-taylor": "people/taylor",
+    "taylor": "people/taylor",
+    "person-wildberger": "people/wildberger",
+    "wildberger": "people/wildberger",
+    "sources": "sources/index",
+    "source-wildberger-2005-divine-proportions": "sources/wildberger-2005-divine-proportions",
+    "topics": "topics/index",
+    "w-01": "topics/w-01/index",
+    "w-02": "topics/w-02/index",
+    "w-03": "topics/w-03/index",
+    "w-04": "topics/w-04/index",
+    "w-05": "topics/w-05/index",
+    "w-06": "topics/w-06/index",
+    "w-07": "topics/w-07/index",
+    "w-08": "topics/w-08/index",
+    "w-09": "topics/w-09/index",
+    "w-10": "topics/w-10/index",
+    "w-11": "topics/w-11/index",
+    "w-12": "topics/w-12/index",
+    "w-13": "topics/w-13/index",
+    "w-14": "topics/w-14/index",
+    "w-15": "topics/w-15/index",
+    "w-16": "topics/w-16/index",
+    "w-17": "topics/w-17/index",
+    "w-18": "topics/w-18/index",
+    "w-19": "topics/w-19/index",
+    "w-20": "topics/w-20/index",
+    "w-21": "topics/w-21/index",
+    "w-22": "topics/w-22/index",
+    "w-23": "topics/w-23/index",
+    "w-24": "topics/w-24/index",
+    "w-25": "topics/w-25/index",
+    "w-26": "topics/w-26/index",
+    "w-27": "topics/w-27/index",
+    "w-28": "topics/w-28/index",
+    "usage": "usage/index"
+  }
+}

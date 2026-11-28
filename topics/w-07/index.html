@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/wildberger/topics/w-07/" />
-  <meta name="description" content="Three planar points A_1, A_2, A_3 with pairwise quadrances Q_1, Q_2, Q_3 are collinear if and only if Archimedes&#39; symmetric quadratic form A(Q_1, Q_2, Q_3) = (Q_1 + Q_2 + Q_3)^2 - 2(Q_1^2 +…" />
+  <meta name="description" content="Polynomial Collinearity Criterion and Radical-Free Triangle Area Algebra" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="W.07 Law II: Triple Quad Formula, Archimedes’ Function &amp; Quadrea — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta property="og:description" content="Three planar points A_1, A_2, A_3 with pairwise quadrances Q_1, Q_2, Q_3 are collinear if and only if Archimedes&#39; symmetric quadratic form A(Q_1, Q_2, Q_3) = (Q_1 + Q_2 + Q_3)^2 - 2(Q_1^2 +…" />
+  <meta property="og:description" content="Polynomial Collinearity Criterion and Radical-Free Triangle Area Algebra" />
   <meta property="og:url" content="https://geometor.github.io/wildberger/topics/w-07/" />
   <meta property="og:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="W.07 Law II: Triple Quad Formula, Archimedes’ Function &amp; Quadrea — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="Three planar points A_1, A_2, A_3 with pairwise quadrances Q_1, Q_2, Q_3 are collinear if and only if Archimedes&#39; symmetric quadratic form A(Q_1, Q_2, Q_3) = (Q_1 + Q_2 + Q_3)^2 - 2(Q_1^2 +…" />
+  <meta name="twitter:description" content="Polynomial Collinearity Criterion and Radical-Free Triangle Area Algebra" />
   <meta name="twitter:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta name="twitter:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
@@ -79,7 +79,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="topics/w-07/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -93,11 +93,15 @@
             <a class="book-nav-btn" href="../w-06/index.html" title="W.06 Law I: Pythagoras’ Theorem &amp; Right Triangle Invariants">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="code.html">Code</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="code.html">Code</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-08/index.html" title="W.08 Law III: The Spread Law &amp; Extended Circumquadrance Law"><span class="nav-label">Next</span> &rarr;</a>
@@ -486,8 +490,8 @@
         </div>
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
-        <p>In classical geometry, collinearity is expressed linearly via distances <span class="math notranslate nohighlight">\(d_1 + d_2 = d_3\)</span> (which depends on ordering), while triangle area uses <a class="person-ref" id="occ-person-heron-1" href="../../people/heron.html#person-heron" data-person="heron" title="Person: heron">Heron</a>’s radical <span class="math notranslate nohighlight">\(\Delta = \sqrt{s(s-a)(s-b)(s-c)}\)</span>. Squaring out all three sign combinations <span class="math notranslate nohighlight">\((\pm\sqrt{Q_1} \pm \sqrt{Q_2} \pm \sqrt{Q_3}) = 0\)</span> yields <a class="person-ref" id="occ-person-archimedes-1" href="../../people/archimedes.html#person-archimedes" data-person="archimedes" title="Person: archimedes">Archimedes</a>’ symmetric polynomial <span class="math notranslate nohighlight">\(\mathcal{A}(Q_1, Q_2, Q_3)\)</span> (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Citation: wildberger2005">Wildberger2005</a>).</p>
-        <p>Over any field <span class="math notranslate nohighlight">\(F\)</span> (<span class="math notranslate nohighlight">\(\operatorname{char} F \neq 2\)</span>), the <a class="term-ref glossary-term" id="occ-term-triple-quad-formula-1" href="../../glossary.html#term-triple-quad-formula" data-term="triple-quad-formula" title="Term: triple-quad-formula">Triple Quad Formula</a> <span class="math notranslate nohighlight">\(\mathcal{A}(Q_1, Q_2, Q_3) = 0\)</span> characterizes collinearity (illustrated by <span class="geom-ref" data-ref="P_col" title="P_col">Pcol</span> on <span class="geom-ref" data-ref="l_base" title="l_base">lbase</span>) without ordering or square roots! When <span class="geom-ref" data-ref="A_1" title="A_1">A1</span>, <span class="geom-ref" data-ref="A_2" title="A_2">A2</span>, <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> form a triangle <span class="geom-ref" data-ref="t" title="t">t</span> with altitude <span class="geom-ref" data-ref="h_3" title="h_3">h3</span>, the <a class="term-ref glossary-term" id="occ-term-quadrea-1" href="../../glossary.html#term-quadrea" data-term="quadrea" title="Term: quadrea">quadrea</a> <span class="math notranslate nohighlight">\(\mathcal{A} = 4 Q_3 Q(A_3, \ell_{\text{base}}) = 16 \Delta^2\)</span> is always an element of <span class="math notranslate nohighlight">\(F\)</span>—for the Heronian <span class="math notranslate nohighlight">\((13, 14, 15)\)</span> triangle with <span class="math notranslate nohighlight">\(Q = (169, 196, 225)\)</span>, <span class="math notranslate nohighlight">\(\mathcal{A} = 112896 = 16 \times 84^2\)</span>.</p>
+        <p>In classical geometry, collinearity is expressed linearly via distances <span class="math notranslate nohighlight">\(d_1 + d_2 = d_3\)</span> (which depends on ordering), while triangle area uses <a class="person-ref" id="occ-person-heron-1" href="../../people/heron.html" data-person="heron" title="Heron: Geometer and engineer whose radical area formula squares cleanly into mathcal{A} = 16 Delta^2.">Heron</a>’s radical <span class="math notranslate nohighlight">\(\Delta = \sqrt{s(s-a)(s-b)(s-c)}\)</span>. Squaring out all three sign combinations <span class="math notranslate nohighlight">\((\pm\sqrt{Q_1} \pm \sqrt{Q_2} \pm \sqrt{Q_3}) = 0\)</span> yields <a class="person-ref" id="occ-person-archimedes-1" href="../../people/archimedes.html" data-person="archimedes" title="Archimedes: Hellenistic mathematician after whom Wildberger named Archimedes’ function mathcal{A}(Q_1, Q_2, Q_3) for collinearity and triangle quadrea.">Archimedes</a>’ symmetric polynomial <span class="math notranslate nohighlight">\(\mathcal{A}(Q_1, Q_2, Q_3)\)</span> (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">Wildberger2005</a>).</p>
+        <p>Over any field <span class="math notranslate nohighlight">\(F\)</span> (<span class="math notranslate nohighlight">\(\operatorname{char} F \neq 2\)</span>), the <a class="term-ref glossary-term" id="occ-term-triple-quad-formula-1" href="../../glossary.html#term-triple-quad-formula" data-term="triple-quad-formula" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">Triple Quad Formula</a> <span class="math notranslate nohighlight">\(\mathcal{A}(Q_1, Q_2, Q_3) = 0\)</span> characterizes collinearity (illustrated by <span class="geom-ref" data-ref="P_col" title="P_col">Pcol</span> on <span class="geom-ref" data-ref="l_base" title="l_base">lbase</span>) without ordering or square roots! When <span class="geom-ref" data-ref="A_1" title="A_1">A1</span>, <span class="geom-ref" data-ref="A_2" title="A_2">A2</span>, <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> form a triangle <span class="geom-ref" data-ref="t" title="t">t</span> with altitude <span class="geom-ref" data-ref="h_3" title="h_3">h3</span>, the <a class="term-ref glossary-term" id="occ-term-quadrea-1" href="../../glossary.html#term-quadrea" data-term="quadrea" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">quadrea</a> <span class="math notranslate nohighlight">\(\mathcal{A} = 4 Q_3 Q(A_3, \ell_{\text{base}}) = 16 \Delta^2\)</span> is always an element of <span class="math notranslate nohighlight">\(F\)</span>—for the Heronian <span class="math notranslate nohighlight">\((13, 14, 15)\)</span> triangle with <span class="math notranslate nohighlight">\(Q = (169, 196, 225)\)</span>, <span class="math notranslate nohighlight">\(\mathcal{A} = 112896 = 16 \times 84^2\)</span>.</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -545,13 +549,13 @@
         <td><p>Part II: The Five Fundamental Laws</p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Euclid’s Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/12/index.html#ii-12" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.12</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/13/index.html#ii-13" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.13</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Citation: euclidelements">EuclidElements</a>)</p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/12/index.html#ii-12" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.12</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/13/index.html#ii-13" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.13</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">EuclidElements</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>GEOMETOR Elements</strong></p></td>
         <td><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.1/index.html#g-1" title="(in Constructive Elements v0.4.3)"><span>G.1 point</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a></p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>GEOMETOR Fundamentals</strong></p></td>
-        <td><p><span class="xref std std-ref">F.3 Biquadratic Forms in Heron’s Formula</span> (<a class="citation-ref" id="occ-cite-seelignotebooks-1" href="../../bibliography.html#cite-seelignotebooks" data-cite="seelignotebooks" title="Citation: seelignotebooks">SeeligNotebooks</a>)</p></td>
+        <td><p><span class="xref std std-ref">F.3 Biquadratic Forms in Heron’s Formula</span> (<a class="citation-ref" id="occ-cite-seelignotebooks-1" href="../../bibliography.html#cite-seelignotebooks" data-cite="seelignotebooks" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">SeeligNotebooks</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>ETC Reference</strong></p></td>
         <td><p>Acute Heronian reference triangle <code class="docutils literal notranslate"><span class="pre">(13,</span> <span class="pre">14,</span> <span class="pre">15)</span></code></p></td>
@@ -617,13 +621,38 @@
             <a class="book-nav-btn" href="../w-06/index.html" title="W.06 Law I: Pythagoras’ Theorem &amp; Right Triangle Invariants">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="../index.html">Principles</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Principles</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-08/index.html" title="W.08 Law III: The Spread Law &amp; Extended Circumquadrance Law"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Principles</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -860,9 +889,10 @@
   <script src="../../_static/documentation_options.js?v=fd825880"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>

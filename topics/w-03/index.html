@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/wildberger/topics/w-03/" />
-  <meta name="description" content="The quadrance between A_1 = [x_1, y_1] and A_2 = [x_2, y_2] is the quadratic form Q(A_1, A_2) = (x_2 - x_1)^2 + (y_2 - y_1)^2; midpoint M divides the quadrance by 4, the locus Q(X, A_1) = Q(X…" />
+  <meta name="description" content="Replacing Irrational Euclidean Distance with Exact Quadratic Point Separation" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="W.03 Quadrance, Midpoints &amp; Point-to-Line Separation — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta property="og:description" content="The quadrance between A_1 = [x_1, y_1] and A_2 = [x_2, y_2] is the quadratic form Q(A_1, A_2) = (x_2 - x_1)^2 + (y_2 - y_1)^2; midpoint M divides the quadrance by 4, the locus Q(X, A_1) = Q(X…" />
+  <meta property="og:description" content="Replacing Irrational Euclidean Distance with Exact Quadratic Point Separation" />
   <meta property="og:url" content="https://geometor.github.io/wildberger/topics/w-03/" />
   <meta property="og:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="W.03 Quadrance, Midpoints &amp; Point-to-Line Separation — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="The quadrance between A_1 = [x_1, y_1] and A_2 = [x_2, y_2] is the quadratic form Q(A_1, A_2) = (x_2 - x_1)^2 + (y_2 - y_1)^2; midpoint M divides the quadrance by 4, the locus Q(X, A_1) = Q(X…" />
+  <meta name="twitter:description" content="Replacing Irrational Euclidean Distance with Exact Quadratic Point Separation" />
   <meta name="twitter:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta name="twitter:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
@@ -79,7 +79,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="topics/w-03/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -93,11 +93,15 @@
             <a class="book-nav-btn" href="../w-02/index.html" title="W.02 Lineations, Central Rotations &amp; Reflections in Lines">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="code.html">Code</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="code.html">Code</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-04/index.html" title="W.04 Spread, Cross, Twist &amp; Line Separation Ratios"><span class="nav-label">Next</span> &rarr;</a>
@@ -488,8 +492,8 @@
         </div>
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
-        <p><a class="term-ref glossary-term" id="occ-term-quadrance-1" href="../../glossary.html#term-quadrance" data-term="quadrance" title="Term: quadrance">Quadrance</a> is the primary point-separation invariant of Rational Trigonometry (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Citation: wildberger2005">Wildberger2005</a>). Because <span class="math notranslate nohighlight">\(Q(A_1, A_2)\)</span> avoids square roots, points in <span class="math notranslate nohighlight">\(F^2\)</span> always have separation in <span class="math notranslate nohighlight">\(F\)</span>. Scaling a displacement by <span class="math notranslate nohighlight">\(\lambda\)</span> multiplies its quadrance by <span class="math notranslate nohighlight">\(\lambda^2\)</span>, so the midpoint <span class="geom-ref" data-ref="M" title="M">M</span> of <span class="geom-ref" data-ref="A_1" title="A_1">A1</span> and <span class="geom-ref" data-ref="A_2" title="A_2">A2</span> satisfies <span class="math notranslate nohighlight">\(Q(A_1, M) = Q(M, A_2) = Q(A_1, A_2)/4\)</span>.</p>
-        <p>Equating quadrances <span class="math notranslate nohighlight">\(Q(X, A_1) = Q(X, A_2)\)</span> cancels the quadratic terms <span class="math notranslate nohighlight">\(x^2 + y^2\)</span>, yielding the linear perpendicular bisector <span class="geom-ref" data-ref="b_12" title="b_12">b12</span> even when <span class="math notranslate nohighlight">\(Q(A_1, A_2)\)</span> is not a square in <span class="math notranslate nohighlight">\(F\)</span>! Similarly, the quadrance from an external point <span class="geom-ref" data-ref="A_0" title="A_0">A0</span> to line <span class="geom-ref" data-ref="l" title="l">l</span> equals <span class="math notranslate nohighlight">\(Q(A_0, F_0)\)</span>, and in any parallelogram the diagonal quadrances sum to twice the sum of adjacent side quadrances. Over fields where <span class="math notranslate nohighlight">\(-1 = i^2\)</span> (such as <span class="math notranslate nohighlight">\(\mathbb{F}_{13}\)</span> with <span class="math notranslate nohighlight">\(5^2 \equiv -1\)</span>), non-coincident points along a <a class="term-ref glossary-term" id="occ-term-null-line-1" href="../../glossary.html#term-null-line" data-term="null-line" title="Term: null-line">null line</a> satisfy <span class="math notranslate nohighlight">\(Q(A_1, A_2) = 0\)</span>.</p>
+        <p><a class="term-ref glossary-term" id="occ-term-quadrance-1" href="../../glossary.html#term-quadrance" data-term="quadrance" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">Quadrance</a> is the primary point-separation invariant of Rational Trigonometry (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">Wildberger2005</a>). Because <span class="math notranslate nohighlight">\(Q(A_1, A_2)\)</span> avoids square roots, points in <span class="math notranslate nohighlight">\(F^2\)</span> always have separation in <span class="math notranslate nohighlight">\(F\)</span>. Scaling a displacement by <span class="math notranslate nohighlight">\(\lambda\)</span> multiplies its quadrance by <span class="math notranslate nohighlight">\(\lambda^2\)</span>, so the midpoint <span class="geom-ref" data-ref="M" title="M">M</span> of <span class="geom-ref" data-ref="A_1" title="A_1">A1</span> and <span class="geom-ref" data-ref="A_2" title="A_2">A2</span> satisfies <span class="math notranslate nohighlight">\(Q(A_1, M) = Q(M, A_2) = Q(A_1, A_2)/4\)</span>.</p>
+        <p>Equating quadrances <span class="math notranslate nohighlight">\(Q(X, A_1) = Q(X, A_2)\)</span> cancels the quadratic terms <span class="math notranslate nohighlight">\(x^2 + y^2\)</span>, yielding the linear perpendicular bisector <span class="geom-ref" data-ref="b_12" title="b_12">b12</span> even when <span class="math notranslate nohighlight">\(Q(A_1, A_2)\)</span> is not a square in <span class="math notranslate nohighlight">\(F\)</span>! Similarly, the quadrance from an external point <span class="geom-ref" data-ref="A_0" title="A_0">A0</span> to line <span class="geom-ref" data-ref="l" title="l">l</span> equals <span class="math notranslate nohighlight">\(Q(A_0, F_0)\)</span>, and in any parallelogram the diagonal quadrances sum to twice the sum of adjacent side quadrances. Over fields where <span class="math notranslate nohighlight">\(-1 = i^2\)</span> (such as <span class="math notranslate nohighlight">\(\mathbb{F}_{13}\)</span> with <span class="math notranslate nohighlight">\(5^2 \equiv -1\)</span>), non-coincident points along a <a class="term-ref glossary-term" id="occ-term-null-line-1" href="../../glossary.html#term-null-line" data-term="null-line" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">null line</a> satisfy <span class="math notranslate nohighlight">\(Q(A_1, A_2) = 0\)</span>.</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -551,7 +555,7 @@
         <td><p>Part I: Preliminaries &amp; Foundational Invariants</p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Euclid’s Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/10/index.html#i-10" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.10</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/04/index.html#ii-4" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.4</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Citation: euclidelements">EuclidElements</a>)</p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/10/index.html#i-10" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.10</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_ii/propositions/04/index.html#ii-4" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">II.4</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">EuclidElements</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>GEOMETOR Elements</strong></p></td>
         <td><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.1/index.html#g-1" title="(in Constructive Elements v0.4.3)"><span>G.1 point</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a></p></td>
@@ -625,13 +629,38 @@
             <a class="book-nav-btn" href="../w-02/index.html" title="W.02 Lineations, Central Rotations &amp; Reflections in Lines">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="../index.html">Principles</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Principles</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-04/index.html" title="W.04 Spread, Cross, Twist &amp; Line Separation Ratios"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Principles</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -868,9 +897,10 @@
   <script src="../../_static/documentation_options.js?v=fd825880"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/wildberger/topics/w-06/" />
-  <meta name="description" content="For any three non-collinear points A_1, A_2, A_3 over a field F (char F != 2) with non-null lines A_1 A_3 and A_2 A_3, the lines A_1 A_3 and A_2 A_3 are perpendicular (s_3 = 1) if and only if…" />
+  <meta name="description" content="Equivalence of Perpendicularity (s_3 = 1) and Additive Quadrances (Q_1 + Q_2 = Q_3)" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="W.06 Law I: Pythagoras’ Theorem &amp; Right Triangle Invariants — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta property="og:description" content="For any three non-collinear points A_1, A_2, A_3 over a field F (char F != 2) with non-null lines A_1 A_3 and A_2 A_3, the lines A_1 A_3 and A_2 A_3 are perpendicular (s_3 = 1) if and only if…" />
+  <meta property="og:description" content="Equivalence of Perpendicularity (s_3 = 1) and Additive Quadrances (Q_1 + Q_2 = Q_3)" />
   <meta property="og:url" content="https://geometor.github.io/wildberger/topics/w-06/" />
   <meta property="og:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="W.06 Law I: Pythagoras’ Theorem &amp; Right Triangle Invariants — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="For any three non-collinear points A_1, A_2, A_3 over a field F (char F != 2) with non-null lines A_1 A_3 and A_2 A_3, the lines A_1 A_3 and A_2 A_3 are perpendicular (s_3 = 1) if and only if…" />
+  <meta name="twitter:description" content="Equivalence of Perpendicularity (s_3 = 1) and Additive Quadrances (Q_1 + Q_2 = Q_3)" />
   <meta name="twitter:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta name="twitter:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
@@ -79,7 +79,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="topics/w-06/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -93,11 +93,15 @@
             <a class="book-nav-btn" href="../w-05/index.html" title="W.05 Spread Polynomials S_n(s) &amp; Pentagonal Golden Spreads">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="code.html">Code</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="code.html">Code</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-07/index.html" title="W.07 Law II: Triple Quad Formula, Archimedes’ Function &amp; Quadrea"><span class="nav-label">Next</span> &rarr;</a>
@@ -487,8 +491,8 @@
         </div>
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
-        <p>In <a class="person-ref" id="occ-person-euclid-1" href="../../people/euclid.html#person-euclid" data-person="euclid" title="Person: euclid">Euclid</a>’s <em>Elements</em> (<a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a> and <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/48/index.html#i-48" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.48</span></a>), <a class="person-ref" id="occ-person-pythagoras-1" href="../../people/pythagoras.html#person-pythagoras" data-person="pythagoras" title="Person: pythagoras">Pythagoras</a>’ theorem equates geometric areas of squares erected on the sides of a right triangle. In Rational Trigonometry (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Citation: wildberger2005">Wildberger2005</a>), <strong>squares on the sides are the native metric</strong>: <span class="math notranslate nohighlight">\(Q_1 + Q_2 = Q_3\)</span> is an exact linear equation in the three side quadrances whenever the lines at <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> have <a class="term-ref glossary-term" id="occ-term-spread-1" href="../../glossary.html#term-spread" data-term="spread" title="Term: spread">spread</a> <span class="math notranslate nohighlight">\(s_3 = 1\)</span>.</p>
-        <p>Two immediate corollaries hold over any field <span class="math notranslate nohighlight">\(F\)</span>: the <strong>Right Quadrea Theorem</strong> <span class="math notranslate nohighlight">\(\mathcal{A} = 4 Q_1 Q_2\)</span>, and the <strong>Right Midpoint Theorem</strong> showing that the midpoint <span class="geom-ref" data-ref="M_3" title="M_3">M3</span> of hypotenuse <span class="math notranslate nohighlight">\(A_1 A_2\)</span> is the <a class="term-ref glossary-term" id="occ-term-circumcenter-1" href="../../glossary.html#term-circumcenter" data-term="circumcenter" title="Term: circumcenter">circumcenter</a> of <span class="geom-ref" data-ref="t" title="t">t</span> with <span class="math notranslate nohighlight">\(Q(M_3, A_1) = Q(M_3, A_2) = Q(M_3, A_3) = Q_3 / 4\)</span>, placing <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> on circle <span class="geom-ref" data-ref="c" title="c">c</span> and splitting the hypotenuse at altitude foot <span class="geom-ref" data-ref="F_3" title="F_3">F3</span> in ratio <span class="math notranslate nohighlight">\(Q_2 : Q_1\)</span>.</p>
+        <p>In <a class="person-ref" id="occ-person-euclid-1" href="../../people/euclid.html" data-person="euclid" title="Euclid: Author of the thirteen books of the Elements, whose synthetic propositions from Books I–IV, VI, and XIII gain field-independent algebraic…">Euclid</a>’s <em>Elements</em> (<a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a> and <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/48/index.html#i-48" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.48</span></a>), <a class="person-ref" id="occ-person-pythagoras-1" href="../../people/pythagoras.html" data-person="pythagoras" title="Pythagoras: Ancient Greek philosopher-geometer associated with Law I of Rational Trigonometry (Q_1 + Q_2 = Q_3 iff s_3 = 1).">Pythagoras</a>’ theorem equates geometric areas of squares erected on the sides of a right triangle. In Rational Trigonometry (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">Wildberger2005</a>), <strong>squares on the sides are the native metric</strong>: <span class="math notranslate nohighlight">\(Q_1 + Q_2 = Q_3\)</span> is an exact linear equation in the three side quadrances whenever the lines at <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> have <a class="term-ref glossary-term" id="occ-term-spread-1" href="../../glossary.html#term-spread" data-term="spread" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">spread</a> <span class="math notranslate nohighlight">\(s_3 = 1\)</span>.</p>
+        <p>Two immediate corollaries hold over any field <span class="math notranslate nohighlight">\(F\)</span>: the <strong>Right Quadrea Theorem</strong> <span class="math notranslate nohighlight">\(\mathcal{A} = 4 Q_1 Q_2\)</span>, and the <strong>Right Midpoint Theorem</strong> showing that the midpoint <span class="geom-ref" data-ref="M_3" title="M_3">M3</span> of hypotenuse <span class="math notranslate nohighlight">\(A_1 A_2\)</span> is the <a class="term-ref glossary-term" id="occ-term-circumcenter-1" href="../../glossary.html#term-circumcenter" data-term="circumcenter" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">circumcenter</a> of <span class="geom-ref" data-ref="t" title="t">t</span> with <span class="math notranslate nohighlight">\(Q(M_3, A_1) = Q(M_3, A_2) = Q(M_3, A_3) = Q_3 / 4\)</span>, placing <span class="geom-ref" data-ref="A_3" title="A_3">A3</span> on circle <span class="geom-ref" data-ref="c" title="c">c</span> and splitting the hypotenuse at altitude foot <span class="geom-ref" data-ref="F_3" title="F_3">F3</span> in ratio <span class="math notranslate nohighlight">\(Q_2 : Q_1\)</span>.</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -550,7 +554,7 @@
         <td><p>Part II: The Five Fundamental Laws</p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Euclid’s Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/48/index.html#i-48" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.48</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/31/index.html#iii-31" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.31</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_vi/propositions/08/index.html#vi-8" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">VI.8</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Citation: euclidelements">EuclidElements</a>)</p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/index.html#i-47" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.47</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/48/index.html#i-48" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.48</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/31/index.html#iii-31" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.31</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_vi/propositions/08/index.html#vi-8" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">VI.8</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">EuclidElements</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>GEOMETOR Elements</strong></p></td>
         <td><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.4/index.html#g-4" title="(in Constructive Elements v0.4.3)"><span>G.4 segment</span></a></p></td>
@@ -622,13 +626,38 @@
             <a class="book-nav-btn" href="../w-05/index.html" title="W.05 Spread Polynomials S_n(s) &amp; Pentagonal Golden Spreads">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="../index.html">Principles</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Principles</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-07/index.html" title="W.07 Law II: Triple Quad Formula, Archimedes’ Function &amp; Quadrea"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Principles</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -865,9 +894,10 @@
   <script src="../../_static/documentation_options.js?v=fd825880"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>

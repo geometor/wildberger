@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/wildberger/topics/w-13/" />
-  <meta name="description" content="For any affine point D = (1 - lambda)*A_1 + lambda*A_2 on side A_1 A_2 of triangle A_1 A_2 A_3, the cevian quadrance satisfies Q(A_3, D) = (1 - lambda)*Q_2 + lambda*Q_1 - lambda*(1 …" />
+  <meta name="description" content="Exact Quadratic Cevian Laws, Apollonius’ Identity, and X(2) Concurrency" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="W.13 Stewart’s Theorem, Median Quadrances &amp; The Centroid — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta property="og:description" content="For any affine point D = (1 - lambda)*A_1 + lambda*A_2 on side A_1 A_2 of triangle A_1 A_2 A_3, the cevian quadrance satisfies Q(A_3, D) = (1 - lambda)*Q_2 + lambda*Q_1 - lambda*(1 …" />
+  <meta property="og:description" content="Exact Quadratic Cevian Laws, Apollonius’ Identity, and X(2) Concurrency" />
   <meta property="og:url" content="https://geometor.github.io/wildberger/topics/w-13/" />
   <meta property="og:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="W.13 Stewart’s Theorem, Median Quadrances &amp; The Centroid — Principles of Rational Trigonometry &amp; Universal Geometry • GEOMETOR" />
-  <meta name="twitter:description" content="For any affine point D = (1 - lambda)*A_1 + lambda*A_2 on side A_1 A_2 of triangle A_1 A_2 A_3, the cevian quadrance satisfies Q(A_3, D) = (1 - lambda)*Q_2 + lambda*Q_1 - lambda*(1 …" />
+  <meta name="twitter:description" content="Exact Quadratic Cevian Laws, Apollonius’ Identity, and X(2) Concurrency" />
   <meta name="twitter:image" content="https://geometor.github.io/wildberger/_static/social/topics.png" />
   <meta name="twitter:image:alt" content="Norman J. Wildberger — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
@@ -79,7 +79,7 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane">
+    <article class="book-layout book-reading-pane" data-pagename="topics/w-13/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
@@ -93,11 +93,15 @@
             <a class="book-nav-btn" href="../w-12/index.html" title="W.12 Vertex Bisectors, Square Vertices &amp; The Four Incenters">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <nav class="book-tracks-nav" aria-label="Document Tracks">
-              <strong class="book-track-item is-active" aria-current="page">Overview</strong>
-              <span class="book-track-sep">&middot;</span>
-              <a class="book-track-item" href="code.html">Code</a>
-            </nav>
+            <div class="book-nav-center-row">
+              <nav class="book-tracks-nav" aria-label="Document Tracks">
+                <strong class="book-track-item is-active" aria-current="page">Overview</strong>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="code.html">Code</a>
+              </nav>
+              <span class="book-track-divider" aria-hidden="true">|</span>
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-14/index.html" title="W.14 Menelaus, Ceva &amp; The Alternate Spreads Theorem"><span class="nav-label">Next</span> &rarr;</a>
@@ -495,8 +499,8 @@
         </div>
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
-        <p><a class="person-ref" id="occ-person-stewart-1" href="../../people/stewart.html#person-stewart" data-person="stewart" title="Person: stewart">Matthew Stewart</a>’s 1746 cevian relation becomes completely algebraic in quadrances (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Citation: wildberger2005">Wildberger2005</a>). Expressing any point <span class="math notranslate nohighlight">\(D\)</span> on <span class="math notranslate nohighlight">\(A_1 A_2\)</span> as the affine combination <span class="math notranslate nohighlight">\((1 - \lambda)A_1 + \lambda A_2\)</span> (with <span class="math notranslate nohighlight">\(R_1 = \lambda^2 Q_3\)</span> and <span class="math notranslate nohighlight">\(R_2 = (1 - \lambda)^2 Q_3\)</span>) gives <span class="math notranslate nohighlight">\(Q(A_3, D)\)</span> as a linear combination of <span class="math notranslate nohighlight">\(Q_1, Q_2, Q_3\)</span>, or in pure quadrances without <span class="math notranslate nohighlight">\(\lambda\)</span> via <a class="term-ref glossary-term" id="occ-term-stewart-s-theorem-1" href="../../glossary.html#term-stewart-s-theorem" data-term="stewart-s-theorem" title="Term: stewart-s-theorem">Stewart's theorem</a>.</p>
-        <p>Setting <span class="math notranslate nohighlight">\(\lambda = 1/2\)</span> gives <a class="person-ref" id="occ-person-apollonius-1" href="../../people/apollonius.html#person-apollonius" data-person="apollonius" title="Person: apollonius">Apollonius</a>’ <strong>Median Quadrance Theorem</strong> <span class="math notranslate nohighlight">\(4 M_3 = 2 Q_1 + 2 Q_2 - Q_3\)</span> for the midpoints <span class="geom-ref" data-ref="M_1" title="M_1">M1</span>, <span class="geom-ref" data-ref="M_2" title="M_2">M2</span>, <span class="geom-ref" data-ref="M_3" title="M_3">M3</span>. Provided <span class="math notranslate nohighlight">\(\operatorname{char} F \neq 3\)</span>, the three medians concur at the <a class="term-ref glossary-term" id="occ-term-centroid-1" href="../../glossary.html#term-centroid" data-term="centroid" title="Term: centroid">centroid</a> <span class="geom-ref" data-ref="G" title="G">G</span> <span class="math notranslate nohighlight">\(= \frac{1}{3}(A_1 + A_2 + A_3)\)</span> (<span class="math notranslate nohighlight">\(X(2)\)</span>), dividing each median in quadrance proportion <span class="math notranslate nohighlight">\(4 : 1\)</span>, while the medial triangle <span class="geom-ref" data-ref="t_med" title="t_med">tmed</span> has side quadrances <span class="math notranslate nohighlight">\(Q_i / 4\)</span> and quadrea <span class="math notranslate nohighlight">\(\mathcal{A} / 16\)</span>.</p>
+        <p><a class="person-ref" id="occ-person-stewart-1" href="../../people/stewart.html" data-person="stewart" title="Stewart: Scottish geometer who published Stewart’s cevian theorem (Some General Theorems, 1746, W.13).">Matthew Stewart</a>’s 1746 cevian relation becomes completely algebraic in quadrances (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography.html#cite-wildberger2005" data-cite="wildberger2005" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">Wildberger2005</a>). Expressing any point <span class="math notranslate nohighlight">\(D\)</span> on <span class="math notranslate nohighlight">\(A_1 A_2\)</span> as the affine combination <span class="math notranslate nohighlight">\((1 - \lambda)A_1 + \lambda A_2\)</span> (with <span class="math notranslate nohighlight">\(R_1 = \lambda^2 Q_3\)</span> and <span class="math notranslate nohighlight">\(R_2 = (1 - \lambda)^2 Q_3\)</span>) gives <span class="math notranslate nohighlight">\(Q(A_3, D)\)</span> as a linear combination of <span class="math notranslate nohighlight">\(Q_1, Q_2, Q_3\)</span>, or in pure quadrances without <span class="math notranslate nohighlight">\(\lambda\)</span> via <a class="term-ref glossary-term" id="occ-term-stewart-s-theorem-1" href="../../glossary.html#term-stewart-s-theorem" data-term="stewart-s-theorem" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">Stewart's theorem</a>.</p>
+        <p>Setting <span class="math notranslate nohighlight">\(\lambda = 1/2\)</span> gives <a class="person-ref" id="occ-person-apollonius-1" href="../../people/apollonius.html" data-person="apollonius" title="Apollonius: Author of Conics, whose median theorem and focal conic reflections become derivative-free polynomial laws in W.13, W.20, and W.21.">Apollonius</a>’ <strong>Median Quadrance Theorem</strong> <span class="math notranslate nohighlight">\(4 M_3 = 2 Q_1 + 2 Q_2 - Q_3\)</span> for the midpoints <span class="geom-ref" data-ref="M_1" title="M_1">M1</span>, <span class="geom-ref" data-ref="M_2" title="M_2">M2</span>, <span class="geom-ref" data-ref="M_3" title="M_3">M3</span>. Provided <span class="math notranslate nohighlight">\(\operatorname{char} F \neq 3\)</span>, the three medians concur at the <a class="term-ref glossary-term" id="occ-term-centroid-1" href="../../glossary.html#term-centroid" data-term="centroid" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">centroid</a> <span class="geom-ref" data-ref="G" title="G">G</span> <span class="math notranslate nohighlight">\(= \frac{1}{3}(A_1 + A_2 + A_3)\)</span> (<span class="math notranslate nohighlight">\(X(2)\)</span>), dividing each median in quadrance proportion <span class="math notranslate nohighlight">\(4 : 1\)</span>, while the medial triangle <span class="geom-ref" data-ref="t_med" title="t_med">tmed</span> has side quadrances <span class="math notranslate nohighlight">\(Q_i / 4\)</span> and quadrea <span class="math notranslate nohighlight">\(\mathcal{A} / 16\)</span>.</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -554,16 +558,16 @@
         <td><p>Part III: Universal Triangle, Conic &amp; Chromogeometry</p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>Euclid’s Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/10/index.html#i-10" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.10</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_vi/propositions/02/index.html#vi-2" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">VI.2</span></a> (Thales’ midpoint parallel theorem, <a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Citation: euclidelements">EuclidElements</a>)</p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/10/index.html#i-10" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">I.10</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_vi/propositions/02/index.html#vi-2" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">VI.2</span></a> (Thales’ midpoint parallel theorem, <a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography.html#cite-euclidelements" data-cite="euclidelements" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">EuclidElements</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>GEOMETOR Elements</strong></p></td>
         <td><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.5/index.html#g-5" title="(in Constructive Elements v0.4.3)"><span>G.5 surface</span></a></p></td>
         </tr>
         <tr class="row-odd"><td><p><strong>GEOMETOR Fundamentals</strong></p></td>
-        <td><p><span class="xref std std-ref">F.6 Centroid</span>, <span class="xref std std-ref">F.46 Stewart’s Theorem</span> (<a class="citation-ref" id="occ-cite-seelignotebooks-1" href="../../bibliography.html#cite-seelignotebooks" data-cite="seelignotebooks" title="Citation: seelignotebooks">SeeligNotebooks</a>)</p></td>
+        <td><p><span class="xref std std-ref">F.6 Centroid</span>, <span class="xref std std-ref">F.46 Stewart’s Theorem</span> (<a class="citation-ref" id="occ-cite-seelignotebooks-1" href="../../bibliography.html#cite-seelignotebooks" data-cite="seelignotebooks" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">SeeligNotebooks</a>)</p></td>
         </tr>
         <tr class="row-even"><td><p><strong>ETC Reference</strong></p></td>
-        <td><p>Centroid <code class="docutils literal notranslate"><span class="pre">X(2)</span></code> in <code class="docutils literal notranslate"><span class="pre">geometor/etc</span></code> (<a class="citation-ref" id="occ-cite-kimberling1998-1" href="../../bibliography.html#cite-kimberling1998" data-cite="kimberling1998" title="Citation: kimberling1998">Kimberling1998</a>)</p></td>
+        <td><p>Centroid <code class="docutils literal notranslate"><span class="pre">X(2)</span></code> in <code class="docutils literal notranslate"><span class="pre">geometor/etc</span></code> (<a class="citation-ref" id="occ-cite-kimberling1998-1" href="../../bibliography.html#cite-kimberling1998" data-cite="kimberling1998" title="Bibliography: Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.">Kimberling1998</a>)</p></td>
         </tr>
         </tbody>
         </table>
@@ -617,13 +621,38 @@
             <a class="book-nav-btn" href="../w-12/index.html" title="W.12 Vertex Bisectors, Square Vertices &amp; The Four Incenters">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
-            <a class="book-toc-link" href="../index.html">Principles</a>
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Principles</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
           </div>
           <div class="book-nav-next">
             <a class="book-nav-btn" href="../w-14/index.html" title="W.14 Menelaus, Ceva &amp; The Alternate Spreads Theorem"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Principles</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
     </article>
   </main>
   <div class="asides">
@@ -860,9 +889,10 @@
   <script src="../../_static/documentation_options.js?v=fd825880"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
