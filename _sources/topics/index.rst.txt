@@ -10,6 +10,9 @@
 :year: 2005
 :year_label: 2005–2026
 :excerpt: A 28-principle executable codex formalizing Rational Trigonometry, Universal Geometry, and Chromogeometry in exact SymPy algebra and interactive vector models.
+:kicker: 2-Track Book Codex · W.01–W.28 · Synthesis & SymPy Code
+:description: Explore all 28 principles across four progressive parts—from affine incidence, quadrance, and spread polynomials through the Five Fundamental Laws, triangle centers over \mathbb{Q}.
+:card_image: topics/w-01/w-01.svg
 
 .. _topics:
 
