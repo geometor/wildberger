@@ -17,45 +17,13 @@ Norman J. Wildberger
 Catalog & Executable Principles
 -------------------------------
 
-.. container:: home-book-hero
+.. card:: topics/index
+   :layout: hero
+   :highlights: W.01 (Incidence) <topics/w-01/index>, W.06 (Pythagoras' Theorem) <topics/w-06/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: topics/w-01/w-01.svg
-         :alt: W.01 Planar Points, Line Proportions and Incidence Determinants Diagram
-         :target: topics/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: 2-Track Book Codex · W.01–W.28 · Synthesis & SymPy Code
-
-      **Principles of Rational Trigonometry & Universal Geometry** — Explore all 28 principles across four progressive parts—from affine incidence, quadrance, and spread polynomials through the Five Fundamental Laws, triangle centers over :math:`\mathbb{Q}` and :math:`\mathbb{F}_p`, rational surveying, and Platonic dihedral spreads.
-
-      .. container:: home-actions
-
-         * :doc:`Browse All 28 Principles → <topics/index>`
-         * :doc:`Start at W.01 (Incidence) → <topics/w-01/index>`
-         * :doc:`W.06 (Pythagoras' Theorem) → <topics/w-06/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: topics/w-23/w-23.svg
-         :alt: W.23 Chromogeometry Blue, Red and Green Metrics Diagram
-         :target: topics/w-23/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Chromogeometry & Algebraic Certificates · Python Toolkit
-
-      **Universal Bilinear Forms & Python API** — Inspect how Blue (Euclidean), Red (Lorentzian), and Green (Hyperbolic) geometries share unified polynomial laws, trace Kepler's golden right triangle in rational invariants, and run the symbolic theorem provers directly via ``geometor.wildberger``.
-
-      .. container:: home-actions
-
-         * :doc:`W.23 (Chromogeometry) → <topics/w-23/index>`
-         * :doc:`W.11 (Kepler's Golden Triangle) → <topics/w-11/index>`
-         * :doc:`Python API Reference → <modules/index>`
+.. card:: topics/w-23/index
+   :layout: hero
+   :highlights: W.11 (Kepler's Golden Triangle) <topics/w-11/index>, Python API Reference <modules/index>
 
 Key Features
 ------------

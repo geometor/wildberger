@@ -2,6 +2,9 @@
 :type: topic
 :category: Universal Bilinear Forms & Chromogeometry
 :tags: Chromogeometry, blue metric, red metric, green metric, Minkowski, Euler line
+:kicker: Chromogeometry & Algebraic Certificates · Python Toolkit
+:description: Inspect how Blue (Euclidean), Red (Lorentzian), and Green (Hyperbolic) geometries share unified polynomial laws, trace Kepler's golden right triangle in rational invariants.
+:card_image: topics/w-23/w-23.svg
 
 .. _w-23:
 
