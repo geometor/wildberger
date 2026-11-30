@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Norman J. Wildberger, Archimedes, Apollonius, René Descartes, and Arthur Cayley
-      * :doc:`Bibliography <bibliography>` — *Divine Proportions* (2005), *Universal Hyperbolic Geometry*, and research papers
+      * :doc:`Bibliography </bibliography/index>` — *Divine Proportions* (2005), *Universal Hyperbolic Geometry*, and research papers
       * :doc:`Glossary <glossary>` — Definitions of quadrance, spread, cross, twist, quadrea, and chromogeometric metrics
 
    .. container:: home-col
@@ -78,7 +78,7 @@ Reference & Project
    usage/index
    glossary
    people/index
-   bibliography
+   bibliography/index
    log/index
    modules/index
    changelog

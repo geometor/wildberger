@@ -28,41 +28,288 @@
         "about-wildberger"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/artin1957": {
+      "id": "bibliography/artin1957",
+      "docname": "bibliography/artin1957",
+      "type": "reference",
+      "title": "Artin1957",
+      "url": "https://geometor.github.io/wildberger/bibliography/artin1957.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Artin, Emil. Geometric Algebra. Interscience Tracts in Pure and Applied Mathematics #3. New York: Interscience Publishers, 1957.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Artin1957",
+      "facets": {
+        "year": "1957",
+        "year_sort": 1957,
+        "year_display": "1957"
+      },
+      "bib": {
+        "citation_key": "artin1957"
+      },
+      "labels": [
+        "cite-artin1957",
+        "artin1957"
+      ]
+    },
+    "bibliography/coxetergreitzer1967": {
+      "id": "bibliography/coxetergreitzer1967",
+      "docname": "bibliography/coxetergreitzer1967",
+      "type": "reference",
+      "title": "CoxeterGreitzer1967",
+      "url": "https://geometor.github.io/wildberger/bibliography/coxetergreitzer1967.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Coxeter, H. S. M., and S. L. Greitzer. Geometry Revisited. New Mathematical Library #19. Washington, DC: Mathematical Association of America, 1967.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "CoxeterGreitzer1967",
+      "facets": {
+        "year": "1967",
+        "year_sort": 1967,
+        "year_display": "1967"
+      },
+      "bib": {
+        "citation_key": "coxetergreitzer1967"
+      },
+      "labels": [
+        "cite-coxetergreitzer1967",
+        "coxetergreitzer1967"
+      ]
+    },
+    "bibliography/euclidelements": {
+      "id": "bibliography/euclidelements",
+      "docname": "bibliography/euclidelements",
+      "type": "reference",
+      "title": "EuclidElements",
+      "url": "https://geometor.github.io/wildberger/bibliography/euclidelements.html",
+      "subtitle": "Translated from the Text of Heiberg with Introduction and Commentary — Sir Thomas L. Heath (1926)",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Euclid. The Thirteen Books of Euclid’s Elements, translated with commentary by Sir Thomas L. Heath, 2nd ed. Cambridge University Press, 1926 (Dover reprint, 1956).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image": "https://geometor.github.io/euclid/heath/volume_I/book_i/propositions/47/0363.g1.svg",
+      "image_alt": "Euclid Book I, Proposition 1 — Equilateral Triangle on a Given Finite Straight Line",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1956",
+        "site_url": "https://geometor.github.io/euclid/heath/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "bib": {
+        "publisher": "Cambridge University Press / Dover Publications",
+        "citation_key": "euclidelements"
+      },
+      "labels": [
+        "cite-euclidelements",
+        "euclidelements"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/wildberger/bibliography.html",
+      "url": "https://geometor.github.io/wildberger/bibliography/",
       "kicker": "GEOMETOR • wildberger",
-      "description": "Foundational monographs, historical treatises, and GEOMETOR sister archives referenced throughout this codex.",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-wildberger2005",
-        "wildberger2005",
-        "cite-wildberger2007",
-        "wildberger2007",
-        "cite-wildberger2008",
-        "wildberger2008",
-        "cite-wildberger2009",
-        "wildberger2009",
-        "cite-artin1957",
-        "artin1957",
-        "cite-coxetergreitzer1967",
-        "coxetergreitzer1967",
-        "cite-euclidelements",
-        "euclidelements",
+        "bibliography"
+      ]
+    },
+    "bibliography/kimberling1998": {
+      "id": "bibliography/kimberling1998",
+      "docname": "bibliography/kimberling1998",
+      "type": "reference",
+      "title": "Kimberling1998",
+      "url": "https://geometor.github.io/wildberger/bibliography/kimberling1998.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Kimberling, Clark. ‘Triangle Centers and Central Triangles.’ Congressus Numerantium 129 (1998): 1–295; and Encyclopedia of Triangle Centers (ETC).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Kimberling1998",
+      "facets": {
+        "year": "1998",
+        "year_sort": 1998,
+        "year_display": "1998"
+      },
+      "bib": {
+        "citation_key": "kimberling1998"
+      },
+      "labels": [
         "cite-kimberling1998",
-        "kimberling1998",
+        "kimberling1998"
+      ]
+    },
+    "bibliography/pacioli1509": {
+      "id": "bibliography/pacioli1509",
+      "docname": "bibliography/pacioli1509",
+      "type": "reference",
+      "title": "Pacioli1509",
+      "url": "https://geometor.github.io/wildberger/bibliography/pacioli1509.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Pacioli, Luca. De Divina Proportione. Venice: Paganino Paganini, 1509 (digital synthesis in geometor/pacioli).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Pacioli1509",
+      "facets": {
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509"
+      },
+      "bib": {
+        "citation_key": "pacioli1509"
+      },
+      "labels": [
         "cite-pacioli1509",
-        "pacioli1509",
+        "pacioli1509"
+      ]
+    },
+    "bibliography/seelignotebooks": {
+      "id": "bibliography/seelignotebooks",
+      "docname": "bibliography/seelignotebooks",
+      "type": "reference",
+      "title": "SeeligNotebooks",
+      "url": "https://geometor.github.io/wildberger/bibliography/seelignotebooks.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Seelig, Fred. Geometric Notebooks and OpenDocument Spreadsheets (archival synthesis in geometor/fundamentals).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "SeeligNotebooks",
+      "bib": {
+        "citation_key": "seelignotebooks"
+      },
+      "labels": [
         "cite-seelignotebooks",
-        "seelignotebooks",
+        "seelignotebooks"
+      ]
+    },
+    "bibliography/snappertroyer1971": {
+      "id": "bibliography/snappertroyer1971",
+      "docname": "bibliography/snappertroyer1971",
+      "type": "reference",
+      "title": "SnapperTroyer1971",
+      "url": "https://geometor.github.io/wildberger/bibliography/snappertroyer1971.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Snapper, Ernst, and Robert J. Troyer. Metric Affine Geometry. New York: Academic Press, 1971 (Dover reprint, 1989).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "SnapperTroyer1971",
+      "facets": {
+        "year": "1971",
+        "year_sort": 1971,
+        "year_display": "1971",
+        "edition_year": "1989"
+      },
+      "bib": {
+        "citation_key": "snappertroyer1971"
+      },
+      "labels": [
         "cite-snappertroyer1971",
         "snappertroyer1971"
+      ]
+    },
+    "bibliography/wildberger2005": {
+      "id": "bibliography/wildberger2005",
+      "docname": "bibliography/wildberger2005",
+      "type": "reference",
+      "title": "Wildberger2005",
+      "url": "https://geometor.github.io/wildberger/bibliography/wildberger2005.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Wildberger, Norman J. Divine Proportions: Rational Trigonometry to Universal Geometry. Sydney: Wild Egg Books, 2005.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Wildberger2005",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005"
+      },
+      "bib": {
+        "citation_key": "wildberger2005"
+      },
+      "labels": [
+        "cite-wildberger2005",
+        "wildberger2005"
+      ]
+    },
+    "bibliography/wildberger2007": {
+      "id": "bibliography/wildberger2007",
+      "docname": "bibliography/wildberger2007",
+      "type": "reference",
+      "title": "Wildberger2007",
+      "url": "https://geometor.github.io/wildberger/bibliography/wildberger2007.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Wildberger, Norman J. ‘A Rational Approach to Trigonometry.’ Math Horizons 15, no. 2 (November 2007): 16–20.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Wildberger2007",
+      "facets": {
+        "year": "2007",
+        "year_sort": 2007,
+        "year_display": "2007"
+      },
+      "bib": {
+        "citation_key": "wildberger2007"
+      },
+      "labels": [
+        "cite-wildberger2007",
+        "wildberger2007"
+      ]
+    },
+    "bibliography/wildberger2008": {
+      "id": "bibliography/wildberger2008",
+      "docname": "bibliography/wildberger2008",
+      "type": "reference",
+      "title": "Wildberger2008",
+      "url": "https://geometor.github.io/wildberger/bibliography/wildberger2008.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Wildberger, Norman J. ‘Chromogeometry.’ The Mathematical Intelligencer / UNSW Preprint (2008–2009).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Wildberger2008",
+      "facets": {
+        "year": "2008",
+        "year_sort": 2008,
+        "year_display": "2008",
+        "edition_year": "2009"
+      },
+      "bib": {
+        "citation_key": "wildberger2008"
+      },
+      "labels": [
+        "cite-wildberger2008",
+        "wildberger2008"
+      ]
+    },
+    "bibliography/wildberger2009": {
+      "id": "bibliography/wildberger2009",
+      "docname": "bibliography/wildberger2009",
+      "type": "reference",
+      "title": "Wildberger2009",
+      "url": "https://geometor.github.io/wildberger/bibliography/wildberger2009.html",
+      "kicker": "GEOMETOR • wildberger",
+      "description": "Wildberger, Norman J. ‘Affine and Projective Universal Geometry.’ Journal of Geometry (UNSW Universal Geometry series, 2009).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
+      "image_alt": "Wildberger2009",
+      "facets": {
+        "year": "2009",
+        "year_sort": 2009,
+        "year_display": "2009"
+      },
+      "bib": {
+        "citation_key": "wildberger2009"
+      },
+      "labels": [
+        "cite-wildberger2009",
+        "wildberger2009"
       ]
     },
     "changelog": {
@@ -2057,29 +2304,29 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-wildberger": "about/index",
-    "bibliography": "bibliography",
-    "cite-wildberger2005": "bibliography",
-    "wildberger2005": "bibliography",
-    "cite-wildberger2007": "bibliography",
-    "wildberger2007": "bibliography",
-    "cite-wildberger2008": "bibliography",
-    "wildberger2008": "bibliography",
-    "cite-wildberger2009": "bibliography",
-    "wildberger2009": "bibliography",
-    "cite-artin1957": "bibliography",
-    "artin1957": "bibliography",
-    "cite-coxetergreitzer1967": "bibliography",
-    "coxetergreitzer1967": "bibliography",
-    "cite-euclidelements": "bibliography",
-    "euclidelements": "bibliography",
-    "cite-kimberling1998": "bibliography",
-    "kimberling1998": "bibliography",
-    "cite-pacioli1509": "bibliography",
-    "pacioli1509": "bibliography",
-    "cite-seelignotebooks": "bibliography",
-    "seelignotebooks": "bibliography",
-    "cite-snappertroyer1971": "bibliography",
-    "snappertroyer1971": "bibliography",
+    "cite-artin1957": "bibliography/artin1957",
+    "artin1957": "bibliography/artin1957",
+    "cite-coxetergreitzer1967": "bibliography/coxetergreitzer1967",
+    "coxetergreitzer1967": "bibliography/coxetergreitzer1967",
+    "cite-euclidelements": "bibliography/euclidelements",
+    "euclidelements": "bibliography/euclidelements",
+    "bibliography": "bibliography/index",
+    "cite-kimberling1998": "bibliography/kimberling1998",
+    "kimberling1998": "bibliography/kimberling1998",
+    "cite-pacioli1509": "bibliography/pacioli1509",
+    "pacioli1509": "bibliography/pacioli1509",
+    "cite-seelignotebooks": "bibliography/seelignotebooks",
+    "seelignotebooks": "bibliography/seelignotebooks",
+    "cite-snappertroyer1971": "bibliography/snappertroyer1971",
+    "snappertroyer1971": "bibliography/snappertroyer1971",
+    "cite-wildberger2005": "bibliography/wildberger2005",
+    "wildberger2005": "bibliography/wildberger2005",
+    "cite-wildberger2007": "bibliography/wildberger2007",
+    "wildberger2007": "bibliography/wildberger2007",
+    "cite-wildberger2008": "bibliography/wildberger2008",
+    "wildberger2008": "bibliography/wildberger2008",
+    "cite-wildberger2009": "bibliography/wildberger2009",
+    "wildberger2009": "bibliography/wildberger2009",
     "glossary": "glossary",
     "person-apollonius": "people/apollonius",
     "apollonius": "people/apollonius",
