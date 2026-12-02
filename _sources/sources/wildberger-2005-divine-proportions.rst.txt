@@ -3,7 +3,6 @@
 :year: 2005
 :era: 17 U.S.C. § 102(b) Catalog
 :languages: English
-:site_url: https://geometor.github.io/wildberger/
 :excerpt: 321-page study reference for Rational Trigonometry laws formalized in SymPy.
 :description: 321-page study reference for Rational Trigonometry laws formalized in SymPy.
 :citation_key: wildberger_2005_divine_proportions
