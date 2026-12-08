@@ -77,21 +77,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-24.svg``)
-   * - **Thematic Part**
-     - Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
-   * - **Classical Surveying**
-     - :person:`Regiomontanus <regiomontanus>` (1471 extremal viewing problem)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.10 Circles and Geometric Mean <f-10>`, :ref:`F.41 Geometric Problems and Extremal Loci <f-41>`, :ref:`F.54 HP-35s Triangle Program and Coordinate Scripts <f-54>`
-   * - **Computational Engine**
-     - Implemented in ``geometor.wildberger.solvers``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-24.svg``)
+
+   **Thematic Part**
+      Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
+
+   **Classical Surveying**
+      :person:`Regiomontanus <regiomontanus>` (1471 extremal viewing problem)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.10 Circles and Geometric Mean <f-10>`, :ref:`F.41 Geometric Problems and Extremal Loci <f-41>`, :ref:`F.54 HP-35s Triangle Program and Coordinate Scripts <f-54>`
+
+   **Computational Engine**
+      Implemented in ``geometor.wildberger.solvers``
 
 Constructive Dependency Graph
 -----------------------------

@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-07.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.1`, :ref:`G.3`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.3 Biquadratic Forms in Heron's Formula <f-03>` (:cite:`SeeligNotebooks`)
-   * - **ETC Reference**
-     - Acute Heronian reference triangle ``(13, 14, 15)``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-07.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`II.12`, :ref:`II.13` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.1`, :ref:`G.3`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.3 Biquadratic Forms in Heron's Formula <f-03>` (:cite:`SeeligNotebooks`)
+
+   **ETC Reference**
+      Acute Heronian reference triangle ``(13, 14, 15)``
 
 Constructive Dependency Graph
 -----------------------------

@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-25.svg``)
-   * - **Thematic Part**
-     - Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
-   * - **Geodetic Canon**
-     - :person:`Willebrord Snellius <snellius>` (1615) & :person:`Peter Andreas Hansen <hansen>` (1841)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.7`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.7 Ceva and Menelaus <f-07>`, :ref:`F.12 Coaxial Circles <f-12>`
-   * - **Exact Solver**
-     - Verified symbolically in ``geometor.wildberger.solvers.solve_hansen_benchmark``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-25.svg``)
+
+   **Thematic Part**
+      Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
+
+   **Geodetic Canon**
+      :person:`Willebrord Snellius <snellius>` (1615) & :person:`Peter Andreas Hansen <hansen>` (1841)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.7`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.7 Ceva and Menelaus <f-07>`, :ref:`F.12 Coaxial Circles <f-12>`
+
+   **Exact Solver**
+      Verified symbolically in ``geometor.wildberger.solvers.solve_hansen_benchmark``
 
 Constructive Dependency Graph
 -----------------------------

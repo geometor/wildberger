@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-17.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`III.20`, :ref:`III.21`, :ref:`III.31`, :ref:`III.35`, :ref:`III.36`, :ref:`X.29` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.7`, :ref:`G.11`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.8 Chord Intersection <f-08>`, :ref:`F.9 Circle Equations <f-09>`, :ref:`F.33 Euclidean (m, n) Generators <f-33>`
-   * - **Number Theory Bridge**
-     - Counts ``p + 1`` (when ``-1`` non-square) or ``p - 1`` rational points over ``F_p``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-17.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`III.20`, :ref:`III.21`, :ref:`III.31`, :ref:`III.35`, :ref:`III.36`, :ref:`X.29` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.7`, :ref:`G.11`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.8 Chord Intersection <f-08>`, :ref:`F.9 Circle Equations <f-09>`, :ref:`F.33 Euclidean (m, n) Generators <f-33>`
+
+   **Number Theory Bridge**
+      Counts ``p + 1`` (when ``-1`` non-square) or ``p - 1`` rational points over ``F_p``
 
 Constructive Dependency Graph
 -----------------------------

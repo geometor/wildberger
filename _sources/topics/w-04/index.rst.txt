@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-04.svg``)
-   * - **Thematic Part**
-     - Part I: Preliminaries & Foundational Invariants
-   * - **Euclid's Elements**
-     - :ref:`I.11`, :ref:`I.13`, :ref:`VI.4` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.14 Conway Notation <f-14>`
-   * - **Sister Codices**
-     - ``geometor/divine`` (exact algebraic ratios without floating-point trig)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-04.svg``)
+
+   **Thematic Part**
+      Part I: Preliminaries & Foundational Invariants
+
+   **Euclid's Elements**
+      :ref:`I.11`, :ref:`I.13`, :ref:`VI.4` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.14 Conway Notation <f-14>`
+
+   **Sister Codices**
+      ``geometor/divine`` (exact algebraic ratios without floating-point trig)
 
 Constructive Dependency Graph
 -----------------------------

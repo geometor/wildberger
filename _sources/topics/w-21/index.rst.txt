@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-21.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Classical Canon**
-     - :person:`Apollonius <apollonius>` (*Conics* III.48) & :person:`Diocles <diocles>` (*On Burning Mirrors*)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.39 Pole and Polar with Respect to a Triangle <f-39>`
-   * - **Algebraic Geometry**
-     - Purely polynomial tangent space over ``Q`` and ``F_p`` without calculus
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-21.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Classical Canon**
+      :person:`Apollonius <apollonius>` (*Conics* III.48) & :person:`Diocles <diocles>` (*On Burning Mirrors*)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.39 Pole and Polar with Respect to a Triangle <f-39>`
+
+   **Algebraic Geometry**
+      Purely polynomial tangent space over ``Q`` and ``F_p`` without calculus
 
 Constructive Dependency Graph
 -----------------------------

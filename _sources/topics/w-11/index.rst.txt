@@ -75,21 +75,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-11.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`I.1`, :ref:`I.5`, :ref:`II.11`, :ref:`VI.30` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.2`, :ref:`G.12`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.18 Equilateral Triangle <f-18>`, :ref:`F.23 Golden Triangles <f-23>`, :ref:`F.30 Isosceles Triangles <f-30>`
-   * - **GEOMETOR ETC & Divine**
-     - Canonical Kepler triangle ``(1, sqrt(phi), phi)`` in ``geometor/etc`` & ``geometor/divine``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-11.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`I.1`, :ref:`I.5`, :ref:`II.11`, :ref:`VI.30` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.2`, :ref:`G.12`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.18 Equilateral Triangle <f-18>`, :ref:`F.23 Golden Triangles <f-23>`, :ref:`F.30 Isosceles Triangles <f-30>`
+
+   **GEOMETOR ETC & Divine**
+      Canonical Kepler triangle ``(1, sqrt(phi), phi)`` in ``geometor/etc`` & ``geometor/divine``
 
 Constructive Dependency Graph
 -----------------------------

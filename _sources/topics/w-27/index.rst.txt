@@ -80,21 +80,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-27.svg``)
-   * - **Thematic Part**
-     - Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
-   * - **Euclid's Elements**
-     - :ref:`XI.4`, :ref:`XIII.13`, :ref:`XIII.14`, :ref:`XIII.15`, :ref:`XIII.16`, :ref:`XIII.17`, :ref:`XIII.18` (:cite:`EuclidElements`)
-   * - **GEOMETOR Pacioli**
-     - *De Divina Proportione* Platonic polyhedra plates (:cite:`Pacioli1509`)
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.18 Equilateral Triangle <f-18>`, :ref:`F.23 Golden Triangles <f-23>`
-   * - **SymPy Proof**
-     - Verified from exact 3D vertex coordinates in ``prove_platonic_dihedral_spreads()``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-27.svg``)
+
+   **Thematic Part**
+      Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
+
+   **Euclid's Elements**
+      :ref:`XI.4`, :ref:`XIII.13`, :ref:`XIII.14`, :ref:`XIII.15`, :ref:`XIII.16`, :ref:`XIII.17`, :ref:`XIII.18` (:cite:`EuclidElements`)
+
+   **GEOMETOR Pacioli**
+      *De Divina Proportione* Platonic polyhedra plates (:cite:`Pacioli1509`)
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.18 Equilateral Triangle <f-18>`, :ref:`F.23 Golden Triangles <f-23>`
+
+   **SymPy Proof**
+      Verified from exact 3D vertex coordinates in ``prove_platonic_dihedral_spreads()``
 
 Constructive Dependency Graph
 -----------------------------

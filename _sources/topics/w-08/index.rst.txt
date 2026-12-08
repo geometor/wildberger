@@ -77,21 +77,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-08.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`III.20`, :ref:`IV.5`, :ref:`VI.4` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.11 Circumcenter <f-11>`, :ref:`F.13 Compare Triangles in Circles <f-13>`
-   * - **ETC Reference**
-     - Circumcenter ``X(3)`` (:cite:`Kimberling1998`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-08.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`III.20`, :ref:`IV.5`, :ref:`VI.4` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.11 Circumcenter <f-11>`, :ref:`F.13 Compare Triangles in Circles <f-13>`
+
+   **ETC Reference**
+      Circumcenter ``X(3)`` (:cite:`Kimberling1998`)
 
 Constructive Dependency Graph
 -----------------------------

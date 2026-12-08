@@ -80,21 +80,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-05.svg``)
-   * - **Thematic Part**
-     - Part I: Preliminaries & Foundational Invariants
-   * - **Euclid's Elements**
-     - :ref:`IV.11`, :ref:`XIII.8` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.12`, :ref:`G.15` (Golden section & pentagonal symmetry)
-   * - **GEOMETOR Pacioli**
-     - *De Divina Proportione* Cap. VII–XXIII (:cite:`Pacioli1509`)
-   * - **Sister Codices**
-     - ``geometor/divine`` (golden ratio :math:`\phi` algebraic field ``Q(phi)``)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-05.svg``)
+
+   **Thematic Part**
+      Part I: Preliminaries & Foundational Invariants
+
+   **Euclid's Elements**
+      :ref:`IV.11`, :ref:`XIII.8` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.12`, :ref:`G.15` (Golden section & pentagonal symmetry)
+
+   **GEOMETOR Pacioli**
+      *De Divina Proportione* Cap. VII–XXIII (:cite:`Pacioli1509`)
+
+   **Sister Codices**
+      ``geometor/divine`` (golden ratio :math:`\phi` algebraic field ``Q(phi)``)
 
 Constructive Dependency Graph
 -----------------------------

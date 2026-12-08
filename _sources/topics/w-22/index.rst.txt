@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-22.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Classical Canon**
-     - :person:`Pappus of Alexandria <pappus>` (*Collection* Book VII) & :person:`Girard Desargues <desargues>`
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.2 Bilinear Transformations <f-02>`, :ref:`F.25 Harmonic Conjugates <f-25>` (:cite:`SeeligNotebooks`)
-   * - **Sister Codices**
-     - ``geometor/pappus`` (projective cross-ratio & harmonic ranges)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-22.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Classical Canon**
+      :person:`Pappus of Alexandria <pappus>` (*Collection* Book VII) & :person:`Girard Desargues <desargues>`
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.2 Bilinear Transformations <f-02>`, :ref:`F.25 Harmonic Conjugates <f-25>` (:cite:`SeeligNotebooks`)
+
+   **Sister Codices**
+      ``geometor/pappus`` (projective cross-ratio & harmonic ranges)
 
 Constructive Dependency Graph
 -----------------------------

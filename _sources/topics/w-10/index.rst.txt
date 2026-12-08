@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-10.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`I.32` (Angle sum of a triangle, :cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.35 Obtuse and Acute Triangles <f-35>`, :ref:`F.53 Geometric Half-Angle Trigonometry <f-53>`
-   * - **3D Algebraic Surface**
-     - Defines the :term:`ellipson` surface in ``[0, 1]^3`` (:ref:`W.28 <w-28>`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-10.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`I.32` (Angle sum of a triangle, :cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.35 Obtuse and Acute Triangles <f-35>`, :ref:`F.53 Geometric Half-Angle Trigonometry <f-53>`
+
+   **3D Algebraic Surface**
+      Defines the :term:`ellipson` surface in ``[0, 1]^3`` (:ref:`W.28 <w-28>`)
 
 Constructive Dependency Graph
 -----------------------------

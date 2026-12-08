@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -503,7 +503,7 @@
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
         <p>Classical circle theorems suffer from case distinctions between acute and obtuse inscribed angles (<span class="math notranslate nohighlight">\(\theta\)</span> vs. <span class="math notranslate nohighlight">\(\pi - \theta\)</span>). Because supplementary rays define the <strong>same line</strong>, every point <span class="geom-ref" data-ref="B" title="B">B</span> on circle <span class="geom-ref" data-ref="c" title="c">c</span> (centered at <span class="geom-ref" data-ref="O_c" title="O_c">Oc</span>) subtends the <strong>exact same spread</strong> <span class="math notranslate nohighlight">\(s(B P_1, B P_2) = Q(P_1, P_2) / (4 K)\)</span> on chord <span class="math notranslate nohighlight">\(P_1 P_2\)</span>, regardless of which arc <span class="geom-ref" data-ref="B" title="B">B</span> inhabits (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography/wildberger2005.html" data-cite="wildberger2005" title="Wildberger2005 (2005): Wildberger, Norman J. Divine Proportions: Rational Trigonometry to Universal Geometry. Sydney: Wild Egg Books, 2005.">Wildberger2005</a>)! And the central spread at <span class="geom-ref" data-ref="O_c" title="O_c">Oc</span> is governed by the second <a class="term-ref glossary-term" id="occ-term-spread-polynomial-1" href="../../glossary.html#term-spread-polynomial" data-term="spread-polynomial" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">spread polynomial</a> <span class="math notranslate nohighlight">\(S_2(s_3) = 4 s_3 (1 - s_3)\)</span>.</p>
-        <p>Similarly, Euclid’s intersecting chords/secants theorem (<a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/35/index.html#iii-35" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.35</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/36/index.html#iii-36" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.36</span></a>) becomes the <strong>Equal Products Theorem</strong>: lines <span class="geom-ref" data-ref="l_sec1" title="l_sec1">lsec1</span> and <span class="geom-ref" data-ref="l_sec2" title="l_sec2">lsec2</span> through <span class="geom-ref" data-ref="A_0" title="A_0">A0</span> cut <span class="geom-ref" data-ref="c" title="c">c</span> at (<span class="geom-ref" data-ref="P_1" title="P_1">P1</span>, <span class="geom-ref" data-ref="Q_1" title="Q_1">Q1</span>) and (<span class="geom-ref" data-ref="B" title="B">B</span>, <span class="geom-ref" data-ref="Q_2" title="Q_2">Q2</span>) with invariant quadrance product <span class="math notranslate nohighlight">\((Q(A_0, O_c) - K)^2\)</span>. Projecting from <span class="math notranslate nohighlight">\([-1, 0]\)</span> parametrizes the unit circle by <span class="math notranslate nohighlight">\(\left[\frac{1 - t^2}{1 + t^2}, \frac{2 t}{1 + t^2}\right]\)</span>, generating all Pythagorean triples over <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span> and counting <span class="math notranslate nohighlight">\(p \mp 1\)</span> points on circles over <span class="math notranslate nohighlight">\(\mathbb{F}_p\)</span>.</p>
+        <p>Similarly, Euclid’s intersecting chords/secants theorem (<a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/35/index.html#iii-35" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.35</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/36/index.html#iii-36" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.36</span></a>) becomes the <strong>Equal Products Theorem</strong>: lines <span class="geom-ref" data-ref="l_sec1" title="l_sec1">lsec1</span> and <span class="geom-ref" data-ref="l_sec2" title="l_sec2">lsec2</span> through <span class="geom-ref" data-ref="A_0" title="A_0">A0</span> cut <span class="geom-ref" data-ref="c" title="c">c</span> at (<span class="geom-ref" data-ref="P_1" title="P_1">P1</span>, <span class="geom-ref" data-ref="Q_1" title="Q_1">Q1</span>) and (<span class="geom-ref" data-ref="B" title="B">B</span>, <span class="geom-ref" data-ref="Q_2" title="Q_2">Q2</span>) with invariant quadrance product <span class="math notranslate nohighlight">\((Q(A_0, O_c) - K)^2\)</span>. Projecting from <span class="math notranslate nohighlight">\([-1, 0]\)</span> parametrizes the unit circle by <span class="math notranslate nohighlight">\(\left[\frac{1 - t^2}{1 + t^2}, \frac{2 t}{1 + t^2}\right]\)</span>, generating all Pythagorean triples over <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span> and counting <span class="math notranslate nohighlight">\(p \mp 1\)</span> points on circles over <span class="math notranslate nohighlight">\(\mathbb{F}_p\)</span>.</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -514,6 +514,7 @@
         </section>
         <section class="level-2" id="symbolic-sympy-verification">
         <h2>Symbolic <code class="docutils literal notranslate"><span class="pre">SymPy</span></code> Verification<a class="headerlink" href="#symbolic-sympy-verification" title="Link to this heading">¶</a></h2>
+        <div class="table-wrap docutils container">
         <table class="docutils align-default">
         <colgroup>
         <col style="width: 36.0%" />
@@ -545,35 +546,26 @@
         </tr>
         </tbody>
         </table>
+        </div>
         </section>
         <section class="level-2" id="cross-repository-canon">
         <h2>Cross-Repository Canon<a class="headerlink" href="#cross-repository-canon" title="Link to this heading">¶</a></h2>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 28.0%" />
-        <col style="width: 72.0%" />
-        </colgroup>
-        <tbody>
-        <tr class="row-odd"><td><p><strong>Executable Demonstration</strong></p></td>
-        <td><p><a class="reference internal" href="code.html"><span class="doc">W.17 Circle Geometry: Subtended Spreads, Secant Products &amp; Rational Points — Code</span></a> (Standalone <code class="docutils literal notranslate"><span class="pre">model.py</span></code> &amp; <code class="docutils literal notranslate"><span class="pre">w-17.svg</span></code>)</p></td>
-        </tr>
-        <tr class="row-even"><td><p><strong>Thematic Part</strong></p></td>
-        <td><p>Part III: Universal Triangle, Conic &amp; Chromogeometry</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><strong>Euclid’s Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/20/index.html#iii-20" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.20</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/21/index.html#iii-21" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.21</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/31/index.html#iii-31" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.31</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/35/index.html#iii-35" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.35</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/36/index.html#iii-36" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">III.36</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/029/index.html#x-29" title="(in GEOMETOR • euclid v0.4.4)"><span class="xref std std-ref">X.29</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography/euclidelements.html" data-cite="euclidelements" title="Euclid of Alexandria — EuclidElements (ca. 300 BCE): Euclid. The Thirteen Books of Euclid’s Elements, translated with commentary by Sir Thomas L. Heath, 2nd ed. Cambridge University Press…">EuclidElements</a>)</p></td>
-        </tr>
-        <tr class="row-even"><td><p><strong>GEOMETOR Elements</strong></p></td>
-        <td><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.7/index.html#g-7" title="(in Constructive Elements v0.4.3)"><span>G.7 plane surface</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.11/index.html#g-11" title="(in Constructive Elements v0.4.3)"><span>G.11 center of a circle</span></a></p></td>
-        </tr>
-        <tr class="row-odd"><td><p><strong>GEOMETOR Fundamentals</strong></p></td>
-        <td><p><span class="xref std std-ref">F.8 Chord Intersection</span>, <span class="xref std std-ref">F.9 Circle Equations</span>, <span class="xref std std-ref">F.33 Euclidean (m, n) Generators</span></p></td>
-        </tr>
-        <tr class="row-even"><td><p><strong>Number Theory Bridge</strong></p></td>
-        <td><p>Counts <code class="docutils literal notranslate"><span class="pre">p</span> <span class="pre">+</span> <span class="pre">1</span></code> (when <code class="docutils literal notranslate"><span class="pre">-1</span></code> non-square) or <code class="docutils literal notranslate"><span class="pre">p</span> <span class="pre">-</span> <span class="pre">1</span></code> rational points over <code class="docutils literal notranslate"><span class="pre">F_p</span></code></p></td>
-        </tr>
-        </tbody>
-        </table>
+        <div class="spec-list docutils container">
+        <dl class="simple">
+        <dt><strong>Executable Demonstration</strong></dt><dd><p><a class="reference internal" href="code.html"><span class="doc">W.17 Circle Geometry: Subtended Spreads, Secant Products &amp; Rational Points — Code</span></a> (Standalone <code class="docutils literal notranslate"><span class="pre">model.py</span></code> &amp; <code class="docutils literal notranslate"><span class="pre">w-17.svg</span></code>)</p>
+        </dd>
+        <dt><strong>Thematic Part</strong></dt><dd><p>Part III: Universal Triangle, Conic &amp; Chromogeometry</p>
+        </dd>
+        <dt><strong>Euclid’s Elements</strong></dt><dd><p><a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/20/index.html#iii-20" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.20</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/21/index.html#iii-21" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.21</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/31/index.html#iii-31" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.31</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/35/index.html#iii-35" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.35</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_II/book_iii/propositions/36/index.html#iii-36" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">III.36</span></a>, <a class="reference external" href="https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/029/index.html#x-29" title="(in GEOMETOR • euclid v0.4.5)"><span class="xref std std-ref">X.29</span></a> (<a class="citation-ref" id="occ-cite-euclidelements-1" href="../../bibliography/euclidelements.html" data-cite="euclidelements" title="Euclid of Alexandria — EuclidElements (ca. 300 BCE): Euclid. The Thirteen Books of Euclid’s Elements, translated with commentary by Sir Thomas L. Heath, 2nd ed. Cambridge University Press…">EuclidElements</a>)</p>
+        </dd>
+        <dt><strong>GEOMETOR Elements</strong></dt><dd><p><a class="reference external" href="https://geometor.github.io/elements/elements2/G.3/index.html#g-3" title="(in Constructive Elements v0.4.3)"><span>G.3 extremities of a segment</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.7/index.html#g-7" title="(in Constructive Elements v0.4.3)"><span>G.7 plane surface</span></a>, <a class="reference external" href="https://geometor.github.io/elements/elements2/G.11/index.html#g-11" title="(in Constructive Elements v0.4.3)"><span>G.11 center of a circle</span></a></p>
+        </dd>
+        <dt><strong>GEOMETOR Fundamentals</strong></dt><dd><p><span class="xref std std-ref">F.8 Chord Intersection</span>, <span class="xref std std-ref">F.9 Circle Equations</span>, <span class="xref std std-ref">F.33 Euclidean (m, n) Generators</span></p>
+        </dd>
+        <dt><strong>Number Theory Bridge</strong></dt><dd><p>Counts <code class="docutils literal notranslate"><span class="pre">p</span> <span class="pre">+</span> <span class="pre">1</span></code> (when <code class="docutils literal notranslate"><span class="pre">-1</span></code> non-square) or <code class="docutils literal notranslate"><span class="pre">p</span> <span class="pre">-</span> <span class="pre">1</span></code> rational points over <code class="docutils literal notranslate"><span class="pre">F_p</span></code></p>
+        </dd>
+        </dl>
+        </div>
         </section>
         <section class="level-2" id="constructive-dependency-graph">
         <h2>Constructive Dependency Graph<a class="headerlink" href="#constructive-dependency-graph" title="Link to this heading">¶</a></h2>
@@ -900,6 +892,7 @@
   <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

@@ -74,21 +74,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-26.svg``)
-   * - **Thematic Part**
-     - Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
-   * - **Physical Canon**
-     - :person:`Galileo Galilei <galileo>` (1638) & :person:`Willebrord Snellius <snellius>` (1621)
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.22 Functions <f-22>`
-   * - **Chromogeometry Bridge**
-     - Relativistic spacetime intervals instantiate the Red metric ``Q_R`` (:ref:`W.23 <w-23>`)
-   * - **Optics Bridge**
-     - Complements parabolic mirror reflection in :ref:`W.21 <w-21>`
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-26.svg``)
+
+   **Thematic Part**
+      Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
+
+   **Physical Canon**
+      :person:`Galileo Galilei <galileo>` (1638) & :person:`Willebrord Snellius <snellius>` (1621)
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.22 Functions <f-22>`
+
+   **Chromogeometry Bridge**
+      Relativistic spacetime intervals instantiate the Red metric ``Q_R`` (:ref:`W.23 <w-23>`)
+
+   **Optics Bridge**
+      Complements parabolic mirror reflection in :ref:`W.21 <w-21>`
 
 Constructive Dependency Graph
 -----------------------------

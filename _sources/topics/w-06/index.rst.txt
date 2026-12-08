@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-06.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`I.47`, :ref:`I.48`, :ref:`III.31`, :ref:`VI.8` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.10 Circles and Geometric Mean <f-10>`, :ref:`F.42 Right Triangles <f-42>`
-   * - **ETC Reference**
-     - Egyptian right triangle ``(3, 4, 5)`` -> ``Q = (9, 16, 25)`` in ``geometor/etc``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-06.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`I.47`, :ref:`I.48`, :ref:`III.31`, :ref:`VI.8` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.10 Circles and Geometric Mean <f-10>`, :ref:`F.42 Right Triangles <f-42>`
+
+   **ETC Reference**
+      Egyptian right triangle ``(3, 4, 5)`` -> ``Q = (9, 16, 25)`` in ``geometor/etc``
 
 Constructive Dependency Graph
 -----------------------------

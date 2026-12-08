@@ -1120,6 +1120,7 @@
       "emblem": "https://geometor.github.io/wildberger/_static/medallion.svg",
       "image": "https://geometor.github.io/wildberger/_images/w-01.svg",
       "image_alt": "Principles of Rational Trigonometry",
+      "media_style": "vector",
       "facets": {
         "author": "Norman J. Wildberger • Formalized by GEOMETOR",
         "year": "2005",
