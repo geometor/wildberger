@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-20.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Classical Canon**
-     - :person:`Apollonius <apollonius>` (*Conics*, Books I–III)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.17 Ellipse <f-17>`, :ref:`F.37 Euler's Inradius Parabola <f-37>`
-   * - **Universal Unification**
-     - Ellipses and hyperbolas share the single polynomial ``A(Q_1, Q_2, S) = 0``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-20.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Classical Canon**
+      :person:`Apollonius <apollonius>` (*Conics*, Books I–III)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.1 Albert's Parabola <f-01>`, :ref:`F.17 Ellipse <f-17>`, :ref:`F.37 Euler's Inradius Parabola <f-37>`
+
+   **Universal Unification**
+      Ellipses and hyperbolas share the single polynomial ``A(Q_1, Q_2, S) = 0``
 
 Constructive Dependency Graph
 -----------------------------

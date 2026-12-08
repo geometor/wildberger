@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-01.svg``)
-   * - **Thematic Part**
-     - Part I: Preliminaries & Foundational Invariants
-   * - **Euclid's Elements**
-     - :ref:`I.11`, :ref:`I.12`, :ref:`I.31` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.1`, :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.14 Conway Notation <f-14>` (:cite:`SeeligNotebooks`)
-   * - **Sister Codices**
-     - ``geometor/pappus`` (projective collinearity & concurrency determinants)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-01.svg``)
+
+   **Thematic Part**
+      Part I: Preliminaries & Foundational Invariants
+
+   **Euclid's Elements**
+      :ref:`I.11`, :ref:`I.12`, :ref:`I.31` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.1`, :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.14 Conway Notation <f-14>` (:cite:`SeeligNotebooks`)
+
+   **Sister Codices**
+      ``geometor/pappus`` (projective collinearity & concurrency determinants)
 
 Constructive Dependency Graph
 -----------------------------

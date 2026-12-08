@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-18.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`III.21`, :ref:`III.22` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.7`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.15 Cyclic Quadrilateral <f-15>` (16 manuscript folios, :cite:`SeeligNotebooks`)
-   * - **Classical Canon**
-     - :person:`Brahmagupta <brahmagupta>` & :person:`Claudius Ptolemy <ptolemy>` (*Almagest*)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-18.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`III.21`, :ref:`III.22` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.7`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.15 Cyclic Quadrilateral <f-15>` (16 manuscript folios, :cite:`SeeligNotebooks`)
+
+   **Classical Canon**
+      :person:`Brahmagupta <brahmagupta>` & :person:`Claudius Ptolemy <ptolemy>` (*Almagest*)
 
 Constructive Dependency Graph
 -----------------------------

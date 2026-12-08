@@ -80,21 +80,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-15.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`IV.5` (Circumscribing a circle about a triangle, :cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.11 Circumcenter <f-11>`, :ref:`F.36 Orthic Triangle <f-36>`, :ref:`F.52 Homogeneous Barycentric Coordinates <f-52>`
-   * - **ETC Reference**
-     - Circumcenter ``X(3)`` & Orthocenter ``X(4)`` (:cite:`Kimberling1998`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-15.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`IV.5` (Circumscribing a circle about a triangle, :cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.11 Circumcenter <f-11>`, :ref:`F.36 Orthic Triangle <f-36>`, :ref:`F.52 Homogeneous Barycentric Coordinates <f-52>`
+
+   **ETC Reference**
+      Circumcenter ``X(3)`` & Orthocenter ``X(4)`` (:cite:`Kimberling1998`)
 
 Constructive Dependency Graph
 -----------------------------

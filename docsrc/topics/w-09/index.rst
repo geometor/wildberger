@@ -76,21 +76,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-09.svg``)
-   * - **Thematic Part**
-     - Part II: The Five Fundamental Laws
-   * - **Euclid's Elements**
-     - :ref:`II.12`, :ref:`II.13` (Obtuse and acute generalizations of Pythagoras)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.14 Conway Notation <f-14>` (:math:`4 S_C^2 = (a^2 + b^2 - c^2)^2`)
-   * - **Classical Bridge**
-     - Replaces ``c^2 = a^2 + b^2 - 2ab cos C`` over arbitrary fields
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-09.svg``)
+
+   **Thematic Part**
+      Part II: The Five Fundamental Laws
+
+   **Euclid's Elements**
+      :ref:`II.12`, :ref:`II.13` (Obtuse and acute generalizations of Pythagoras)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.14 Conway Notation <f-14>` (:math:`4 S_C^2 = (a^2 + b^2 - c^2)^2`)
+
+   **Classical Bridge**
+      Replaces ``c^2 = a^2 + b^2 - 2ab cos C`` over arbitrary fields
 
 Constructive Dependency Graph
 -----------------------------

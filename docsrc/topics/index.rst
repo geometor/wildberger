@@ -13,6 +13,7 @@
 :kicker: 2-Track Book Codex · W.01–W.28 · Synthesis & SymPy Code
 :description: Explore all 28 principles across four progressive parts—from affine incidence, quadrance, and spread polynomials through the Five Fundamental Laws, triangle centers over ℚ and finite fields, Chromogeometry, and 3D Platonic dihedral spreads.
 :card_image: topics/w-01/w-01.svg
+:media_style: vector
 
 .. _topics:
 

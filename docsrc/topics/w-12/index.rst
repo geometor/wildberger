@@ -78,21 +78,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-12.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`I.9`, :ref:`IV.4` (Angle bisection and inscribed circle, :cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.8`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.28 Incenter <f-28>`, :ref:`F.29 Inradius <f-29>` (:cite:`SeeligNotebooks`)
-   * - **ETC Reference**
-     - Incenter ``X(1)`` & Excenters in ``geometor/etc`` (:cite:`Kimberling1998`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-12.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`I.9`, :ref:`IV.4` (Angle bisection and inscribed circle, :cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.8`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.28 Incenter <f-28>`, :ref:`F.29 Inradius <f-29>` (:cite:`SeeligNotebooks`)
+
+   **ETC Reference**
+      Incenter ``X(1)`` & Excenters in ``geometor/etc`` (:cite:`Kimberling1998`)
 
 Constructive Dependency Graph
 -----------------------------

@@ -84,21 +84,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-23.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Relativistic Canon**
-     - :person:`Hermann Minkowski <minkowski>` (1908 spacetime metric ``dx^2 - dt^2``)
-   * - **Chromogeometry**
-     - :cite:`Wildberger2008` (*Chromogeometry*, 12+ colored triangle center theorems)
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.6 Centroid <f-06>`, :ref:`F.34 Nine-Point Circle <f-34>`
-   * - **Universal Invariance**
-     - All Five Laws hold verbatim for Blue, Red, Green, and arbitrary ``M = M^T``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-23.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Relativistic Canon**
+      :person:`Hermann Minkowski <minkowski>` (1908 spacetime metric ``dx^2 - dt^2``)
+
+   **Chromogeometry**
+      :cite:`Wildberger2008` (*Chromogeometry*, 12+ colored triangle center theorems)
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.6 Centroid <f-06>`, :ref:`F.34 Nine-Point Circle <f-34>`
+
+   **Universal Invariance**
+      All Five Laws hold verbatim for Blue, Red, Green, and arbitrary ``M = M^T``
 
 Constructive Dependency Graph
 -----------------------------

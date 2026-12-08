@@ -73,21 +73,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-28.svg``)
-   * - **Thematic Part**
-     - Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
-   * - **Classical Curves**
-     - :person:`Jakob Bernoulli <bernoulli>` (1694) & :person:`René Descartes <descartes>` (1638)
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.22 Functions <f-22>`, :ref:`F.51 Apollonian Circles and the Problem of Apollonius <f-51>`
-   * - **Triple Spread Geometry**
-     - Geometric locus of Law V (:ref:`W.10 <w-10>`) in spread space ``(s_1, s_2, s_3)``
-   * - **Universal Synthesis**
-     - Completes the 28-Principle GEOMETOR Wildberger Codex
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-28.svg``)
+
+   **Thematic Part**
+      Part IV: Practical Solvers, 3D Platonic Geometry & Polar Curves
+
+   **Classical Curves**
+      :person:`Jakob Bernoulli <bernoulli>` (1694) & :person:`René Descartes <descartes>` (1638)
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.22 Functions <f-22>`, :ref:`F.51 Apollonian Circles and the Problem of Apollonius <f-51>`
+
+   **Triple Spread Geometry**
+      Geometric locus of Law V (:ref:`W.10 <w-10>`) in spread space ``(s_1, s_2, s_3)``
+
+   **Universal Synthesis**
+      Completes the 28-Principle GEOMETOR Wildberger Codex
 
 Constructive Dependency Graph
 -----------------------------

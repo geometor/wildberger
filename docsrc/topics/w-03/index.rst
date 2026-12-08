@@ -79,21 +79,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-03.svg``)
-   * - **Thematic Part**
-     - Part I: Preliminaries & Foundational Invariants
-   * - **Euclid's Elements**
-     - :ref:`I.10`, :ref:`I.47`, :ref:`II.4` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.1`, :ref:`G.3`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.9 Circle Equations <f-09>`
-   * - **Sister Codices**
-     - ``geometor/model`` (exact polynomial distance/quadrance algebra)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-03.svg``)
+
+   **Thematic Part**
+      Part I: Preliminaries & Foundational Invariants
+
+   **Euclid's Elements**
+      :ref:`I.10`, :ref:`I.47`, :ref:`II.4` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.1`, :ref:`G.3`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.9 Circle Equations <f-09>`
+
+   **Sister Codices**
+      ``geometor/model`` (exact polynomial distance/quadrance algebra)
 
 Constructive Dependency Graph
 -----------------------------

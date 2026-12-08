@@ -78,21 +78,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-13.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`I.10`, :ref:`VI.2` (Thales' midpoint parallel theorem, :cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.6 Centroid <f-06>`, :ref:`F.46 Stewart's Theorem <f-46>` (:cite:`SeeligNotebooks`)
-   * - **ETC Reference**
-     - Centroid ``X(2)`` in ``geometor/etc`` (:cite:`Kimberling1998`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-13.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`I.10`, :ref:`VI.2` (Thales' midpoint parallel theorem, :cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.6 Centroid <f-06>`, :ref:`F.46 Stewart's Theorem <f-46>` (:cite:`SeeligNotebooks`)
+
+   **ETC Reference**
+      Centroid ``X(2)`` in ``geometor/etc`` (:cite:`Kimberling1998`)
 
 Constructive Dependency Graph
 -----------------------------

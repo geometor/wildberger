@@ -80,21 +80,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-16.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`III.31`, :ref:`IV.5` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.34 Nine-Point Circle <f-34>` (:cite:`SeeligNotebooks`)
-   * - **ETC Reference**
-     - Centers ``X(2)``, ``X(3)``, ``X(4)``, ``X(5)`` in ``geometor/etc`` (:cite:`Kimberling1998`)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-16.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`III.31`, :ref:`IV.5` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`, :ref:`G.7`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.34 Nine-Point Circle <f-34>` (:cite:`SeeligNotebooks`)
+
+   **ETC Reference**
+      Centers ``X(2)``, ``X(3)``, ``X(4)``, ``X(5)`` in ``geometor/etc`` (:cite:`Kimberling1998`)
 
 Constructive Dependency Graph
 -----------------------------

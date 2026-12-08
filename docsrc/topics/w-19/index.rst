@@ -78,21 +78,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-19.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`IV.11`, :ref:`XIII.8`, :ref:`XIII.11` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.10`, :ref:`G.12`, :ref:`G.25`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.23 Golden Triangles <f-23>`, :ref:`F.40 Regular Polygons and Nested Radicals <f-40>`
-   * - **GEOMETOR Pacioli**
-     - *De Divina Proportione* (:cite:`Pacioli1509`) & ``geometor/divine``
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-19.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`IV.11`, :ref:`XIII.8`, :ref:`XIII.11` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.10`, :ref:`G.12`, :ref:`G.25`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.23 Golden Triangles <f-23>`, :ref:`F.40 Regular Polygons and Nested Radicals <f-40>`
+
+   **GEOMETOR Pacioli**
+      *De Divina Proportione* (:cite:`Pacioli1509`) & ``geometor/divine``
 
 Constructive Dependency Graph
 -----------------------------

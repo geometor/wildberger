@@ -81,21 +81,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-02.svg``)
-   * - **Thematic Part**
-     - Part I: Preliminaries & Foundational Invariants
-   * - **Euclid's Elements**
-     - :ref:`I.9`, :ref:`I.10`, :ref:`I.12` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.3`, :ref:`G.4`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.5 Centers of Similitude <f-05>`
-   * - **Metric Affine Canon**
-     - :cite:`SnapperTroyer1971` (Orthogonal reflections over general fields)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-02.svg``)
+
+   **Thematic Part**
+      Part I: Preliminaries & Foundational Invariants
+
+   **Euclid's Elements**
+      :ref:`I.9`, :ref:`I.10`, :ref:`I.12` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.3`, :ref:`G.4`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.5 Centers of Similitude <f-05>`
+
+   **Metric Affine Canon**
+      :cite:`SnapperTroyer1971` (Orthogonal reflections over general fields)
 
 Constructive Dependency Graph
 -----------------------------

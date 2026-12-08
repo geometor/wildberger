@@ -74,21 +74,25 @@ Symbolic ``SymPy`` Verification
 Cross-Repository Canon
 ----------------------
 
-.. list-table::
-   :widths: 28 72
+.. container:: spec-list
 
-   * - **Executable Demonstration**
-     - :doc:`code` (Standalone ``model.py`` & ``w-14.svg``)
-   * - **Thematic Part**
-     - Part III: Universal Triangle, Conic & Chromogeometry
-   * - **Euclid's Elements**
-     - :ref:`VI.2` (:cite:`EuclidElements`)
-   * - **GEOMETOR Elements**
-     - :ref:`G.5`
-   * - **GEOMETOR Fundamentals**
-     - :ref:`F.7 Ceva and Menelaus <f-07>` (26 manuscript folios, :cite:`SeeligNotebooks`)
-   * - **Sister Codices**
-     - ``geometor/pappus`` (projective incidence & transversal invariants)
+   **Executable Demonstration**
+      :doc:`code` (Standalone ``model.py`` & ``w-14.svg``)
+
+   **Thematic Part**
+      Part III: Universal Triangle, Conic & Chromogeometry
+
+   **Euclid's Elements**
+      :ref:`VI.2` (:cite:`EuclidElements`)
+
+   **GEOMETOR Elements**
+      :ref:`G.5`
+
+   **GEOMETOR Fundamentals**
+      :ref:`F.7 Ceva and Menelaus <f-07>` (26 manuscript folios, :cite:`SeeligNotebooks`)
+
+   **Sister Codices**
+      ``geometor/pappus`` (projective incidence & transversal invariants)
 
 Constructive Dependency Graph
 -----------------------------
