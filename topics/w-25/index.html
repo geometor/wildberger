@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
@@ -86,7 +86,7 @@
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
             <a class="book-section-home-link" href="../index.html">Principles</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <span class="book-crumb-current" aria-current="page">W.25 Snellius</span>
+            <span class="book-crumb-current" aria-current="page">W.25 Snellius–Pothenot Resection & Hansen’s…</span>
           </nav>
         </div>
         <div class="book-header-nav">
@@ -491,7 +491,7 @@
         <section class="level-2" id="mathematical-synthesis">
         <h2>Mathematical Synthesis<a class="headerlink" href="#mathematical-synthesis" title="Link to this heading">¶</a></h2>
         <p>Two famous benchmarks of 17th–19th century geodesy showcase the computational power of Rational Trigonometry (<a class="citation-ref" id="occ-cite-wildberger2005-1" href="../../bibliography/wildberger2005.html" data-cite="wildberger2005" title="Wildberger2005 (2005): Wildberger, Norman J. Divine Proportions: Rational Trigonometry to Universal Geometry. Sydney: Wild Egg Books, 2005.">Wildberger2005</a>). In <a class="person-ref" id="occ-person-snellius-1" href="../../people/snellius.html" data-person="snellius" title="Snellius: Dutch astronomer and geodesist who pioneered triangulation resection (1615, W.25) and the law of refraction (n_1^2 s_1 = n_2^2 s_2, W.26).">Willebrord Snellius</a>’ resection problem (1615, later revisited by Pothenot), an observer measures spreads <span class="math notranslate nohighlight">\(r_1 = s(P A, P B)\)</span> and <span class="math notranslate nohighlight">\(r_2 = s(P B, P C)\)</span> toward three known landmarks; each spread defines an explicit circumcircle chord locus (<a class="reference internal" href="../w-17/index.html#w-17"><span class="std std-ref">W.17</span></a>), reducing resection to circle-circle intersection.</p>
-        <p>In <a class="person-ref" id="occ-person-hansen-1" href="../../people/hansen.html" data-person="hansen" title="Hansen: Danish-German astronomer and geodesist who formulated Hansen’s two-station surveying problem (1841, W.25).">Peter Andreas Hansen</a>’s two-station problem (1841), landmarks <span class="geom-ref" data-ref="A" title="A">A</span> and <span class="geom-ref" data-ref="B" title="B">B</span> have known quadrance <span class="math notranslate nohighlight">\(Q(A, B) = 26\)</span>, while an observer at unknown stations <span class="geom-ref" data-ref="C" title="C">C</span> and <span class="geom-ref" data-ref="D" title="D">D</span> (<span class="geom-ref" data-ref="q_hansen" title="q_hansen">qhansen</span>, diagonals <span class="geom-ref" data-ref="d_ac" title="d_ac">dac</span>, <span class="geom-ref" data-ref="d_bd" title="d_bd">dbd</span>) measures only the rational spreads among lines <span class="math notranslate nohighlight">\(C A, C B, C D\)</span> and <span class="math notranslate nohighlight">\(D A, D B, D C\)</span>. Combining two <a class="term-ref glossary-term" id="occ-term-triple-spread-formula-1" href="../../glossary.html#term-triple-spread-formula" data-term="triple-spread-formula" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">Triple Spread Formula</a> relations with the <strong>Alternate Spreads</strong> ratio (<a class="reference internal" href="../w-14/index.html#w-14"><span class="std std-ref">W.14</span></a>) recovers all four unknown quadrances (<span class="math notranslate nohighlight">\(Q(A,D)=17, Q(B,C)=17, Q(A,C)=41, Q(B,D)=25\)</span>) with zero rounding error!</p>
+        <p>In <a class="person-ref" id="occ-person-hansen-1" href="../../people/hansen.html" data-person="hansen" title="Hansen: Danish-German astronomer and geodesist who formulated Hansen’s two-station surveying problem (1841, W.25).">Peter Andreas Hansen</a>’s two-station problem (1841), landmarks <span class="geom-ref" data-ref="A" title="A">A</span> and <span class="geom-ref" data-ref="B" title="B">B</span> have known quadrance <span class="math notranslate nohighlight">\(Q(A, B) = 26\)</span>, while an observer at unknown stations <span class="geom-ref" data-ref="C" title="C">C</span> and <span class="geom-ref" data-ref="D" title="D">D</span> (<span class="geom-ref" data-ref="q_hansen" title="q_hansen">q<sub>hansen</sub></span>, diagonals <span class="geom-ref" data-ref="d_ac" title="d_ac">d<sub>ac</sub></span>, <span class="geom-ref" data-ref="d_bd" title="d_bd">d<sub>bd</sub></span>) measures only the rational spreads among lines <span class="math notranslate nohighlight">\(C A, C B, C D\)</span> and <span class="math notranslate nohighlight">\(D A, D B, D C\)</span>. Combining two <a class="term-ref glossary-term" id="occ-term-triple-spread-formula-1" href="../../glossary.html#term-Triple-Spread-Formula" data-term="triple-spread-formula" title="Glossary: Algebraic definitions and quadratic invariants referenced across the 28 principles of the GEOMETOR Wildberger codex.">Triple Spread Formula</a> relations with the <strong>Alternate Spreads</strong> ratio (<a class="reference internal" href="../w-14/index.html#w-14"><span class="std std-ref">W.14</span></a>) recovers all four unknown quadrances (<span class="math notranslate nohighlight">\(Q(A,D)=17, Q(B,C)=17, Q(A,C)=41, Q(B,D)=25\)</span>) with zero rounding error!</p>
         </section>
         <section class="level-2" id="key-algebraic-identities">
         <h2>Key Algebraic Identities<a class="headerlink" href="#key-algebraic-identities" title="Link to this heading">¶</a></h2>
@@ -874,7 +874,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
